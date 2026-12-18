@@ -1,0 +1,3514 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="IronStride" />
+  <meta name="theme-color" content="#090e1a" id="meta-theme-color" />
+  <title>IronStride — Shoulder-Safe 3x/Week Gym &amp; Visceral Fat Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+       1. 6 SWITCHABLE HIGH-CONTRAST THEMES
+       ========================================================================== */
+    :root,
+    [data-theme="midnight"] {
+      --bg-app: #090e1a;
+      --bg-surface: #11192c;
+      --bg-surface-2: #19243d;
+      --border-color: rgba(148, 163, 184, 0.18);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #8596ae;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --accent-text: #061322;
+      --success: #22c55e;
+      --success-soft: rgba(34, 197, 94, 0.16);
+      --success-text: #052e16;
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.16);
+      --danger: #f43f5e;
+      --shadow-card: 0 10px 26px -6px rgba(0, 0, 0, 0.45);
+      --gradient-hero: linear-gradient(135deg, #172542 0%, #0d1526 100%);
+    }
+
+    [data-theme="solar"] {
+      --bg-app: #140c09;
+      --bg-surface: #21140f;
+      --bg-surface-2: #2e1c15;
+      --border-color: rgba(251, 146, 60, 0.24);
+      --text-primary: #fff7ed;
+      --text-secondary: #fed7aa;
+      --text-muted: #fdba74;
+      --accent: #f97316;
+      --accent-soft: rgba(249, 115, 22, 0.18);
+      --accent-text: #1c0a04;
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.16);
+      --success-text: #052e16;
+      --warning: #facc15;
+      --warning-soft: rgba(250, 204, 21, 0.16);
+      --danger: #fb7185;
+      --shadow-card: 0 10px 26px -6px rgba(0, 0, 0, 0.55);
+      --gradient-hero: linear-gradient(135deg, #431407 0%, #1c0f0a 100%);
+    }
+
+    [data-theme="emerald"] {
+      --bg-app: #06130e;
+      --bg-surface: #0c2118;
+      --bg-surface-2: #133124;
+      --border-color: rgba(52, 211, 153, 0.22);
+      --text-primary: #ecfdf5;
+      --text-secondary: #a7f3d0;
+      --text-muted: #6ee7b7;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.18);
+      --accent-text: #04170f;
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.18);
+      --success-text: #052e16;
+      --warning: #fbbf24;
+      --warning-soft: rgba(251, 191, 36, 0.16);
+      --danger: #fb7185;
+      --shadow-card: 0 10px 26px -6px rgba(0, 0, 0, 0.5);
+      --gradient-hero: linear-gradient(135deg, #064e3b 0%, #071b13 100%);
+    }
+
+    [data-theme="daylight"] {
+      --bg-app: #f1f5f9;
+      --bg-surface: #ffffff;
+      --bg-surface-2: #f8fafc;
+      --border-color: rgba(15, 23, 42, 0.12);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #52627a;
+      --accent: #0369a1;
+      --accent-soft: rgba(3, 105, 161, 0.11);
+      --accent-text: #ffffff;
+      --success: #166534;
+      --success-soft: rgba(22, 101, 52, 0.11);
+      --success-text: #ffffff;
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.11);
+      --danger: #be123c;
+      --shadow-card: 0 8px 22px -4px rgba(15, 23, 42, 0.08);
+      --gradient-hero: linear-gradient(135deg, #ffffff 0%, #e0f2fe 100%);
+    }
+
+    [data-theme="court"] {
+      --bg-app: #0a1122;
+      --bg-surface: #121e38;
+      --bg-surface-2: #1b2c50;
+      --border-color: rgba(190, 242, 100, 0.24);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #bef264;
+      --accent-soft: rgba(190, 242, 100, 0.16);
+      --accent-text: #0a1122;
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.16);
+      --success-text: #052e16;
+      --warning: #facc15;
+      --warning-soft: rgba(250, 204, 21, 0.16);
+      --danger: #fb7185;
+      --shadow-card: 0 10px 26px -6px rgba(0, 0, 0, 0.5);
+      --gradient-hero: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
+    }
+
+    [data-theme="sunset"] {
+      --bg-app: #130d21;
+      --bg-surface: #1e1533;
+      --bg-surface-2: #2a1e47;
+      --border-color: rgba(251, 191, 36, 0.24);
+      --text-primary: #faf5ff;
+      --text-secondary: #d8b4fe;
+      --text-muted: #a78bfa;
+      --accent: #fbbf24;
+      --accent-soft: rgba(251, 191, 36, 0.18);
+      --accent-text: #1c1005;
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.16);
+      --success-text: #052e16;
+      --warning: #fb923c;
+      --warning-soft: rgba(251, 146, 60, 0.16);
+      --danger: #fb7185;
+      --shadow-card: 0 10px 26px -6px rgba(0, 0, 0, 0.52);
+      --gradient-hero: linear-gradient(135deg, #4c1d95 0%, #1e1533 100%);
+    }
+
+    /* ==========================================================================
+       2. BASE & RESPONSIVE LAYOUT
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-app);
+      color: var(--text-primary);
+      line-height: 1.5;
+      overflow-x: clip;
+      min-height: 100vh;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .app-shell {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 14px 14px calc(96px + env(safe-area-inset-bottom)) 14px;
+    }
+
+    /* ==========================================================================
+       3. HEADER & NAVIGATION (MOBILE BOTTOM BAR -> DESKTOP TOP BAR)
+       ========================================================================== */
+    .top-header {
+      background: var(--gradient-hero);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: calc(16px + env(safe-area-inset-top)) 16px 16px 16px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 14px;
+    }
+
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 1.38rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin: 0 0 2px 0;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .icon-pill-btn {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      border-radius: 11px;
+      padding: 7px 11px;
+      min-height: 36px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.12s ease, border-color 0.2s ease;
+    }
+
+    .icon-pill-btn:active {
+      transform: scale(0.95);
+    }
+
+    .icon-pill-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .badge-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .status-badge {
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .status-badge.safe {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: var(--success-soft);
+      border-color: color-mix(in srgb, var(--success) 38%, transparent);
+    }
+
+    .status-badge.accent {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-soft);
+      border-color: color-mix(in srgb, var(--accent) 38%, transparent);
+    }
+
+    .app-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
+      z-index: 900;
+    }
+
+    .nav-tab {
+      flex: 1;
+      max-width: 180px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      padding: 6px 4px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 0.73rem;
+      font-weight: 700;
+    }
+
+    .nav-tab .nav-icon {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    .nav-tab.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    @media (min-width: 768px) {
+      .app-shell {
+        padding-bottom: 36px;
+      }
+      .app-nav {
+        position: sticky;
+        top: 10px;
+        bottom: auto;
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        margin-bottom: 14px;
+        padding: 6px;
+        box-shadow: var(--shadow-card);
+      }
+      .nav-tab {
+        flex-direction: row;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 14px;
+        font-size: 0.84rem;
+      }
+    }
+
+    /* ==========================================================================
+       4. SHARED COMPONENTS & VIEWPORT-CLAMPED MODALS
+       ========================================================================== */
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 15px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+      border: none;
+      border-radius: 11px;
+      padding: 8px 13px;
+      min-height: 36px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.95);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface-2);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 11px;
+      padding: 7px 11px;
+      min-height: 36px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+    }
+
+    .btn-secondary:active {
+      transform: scale(0.95);
+    }
+
+    .btn-secondary.active-state {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mini-input {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 16px;
+      min-height: 38px;
+      width: 112px;
+    }
+
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(5px);
+      z-index: 1500;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 18px;
+      width: 100%;
+      max-width: 480px;
+      max-height: 90dvh;
+      overflow-y: auto;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.65);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .close-btn {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 800;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ==========================================================================
+       5. TAB 1: MON–SUN TRACKER
+       ========================================================================== */
+    .day-strip {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 5px;
+      margin-bottom: 14px;
+    }
+
+    .day-pill {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 13px;
+      padding: 8px 2px;
+      min-width: 0;
+      overflow: hidden;
+      text-align: center;
+      cursor: pointer;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .day-pill.selected {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+      font-weight: 800;
+    }
+
+    .day-pill.completed:not(.selected) {
+      border-color: var(--success);
+      background: var(--success-soft);
+      color: var(--text-primary);
+    }
+
+    .day-name { font-size: 0.76rem; font-weight: 800; }
+    .day-tag {
+      font-size: 0.6rem;
+      opacity: 0.9;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .day-tag-short { display: none; }
+    @media (max-width: 420px) {
+      .day-strip { gap: 4px; }
+      .day-tag-full { display: none; }
+      .day-tag-short { display: inline; }
+      .day-tag { font-size: 0.56rem; }
+      .day-name { font-size: 0.71rem; }
+    }
+    .day-count {
+      font-size: 0.64rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .progress-wrap {
+      background: var(--bg-surface-2);
+      border-radius: 999px;
+      height: 11px;
+      overflow: hidden;
+      margin: 10px 0 6px 0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), var(--success));
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .habit-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 13px;
+      margin-bottom: 10px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-card);
+    }
+
+    .habit-item.checked {
+      opacity: 0.82;
+      border-color: var(--success);
+      background: var(--success-soft);
+    }
+
+    .habit-checkbox {
+      position: relative;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 2px solid var(--accent);
+      background: transparent;
+      color: var(--accent-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.95rem;
+      cursor: pointer;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .habit-checkbox::after {
+      content: '';
+      position: absolute;
+      inset: -8px;
+    }
+
+    .habit-checkbox.compact {
+      width: 24px;
+      height: 24px;
+      font-size: 0.8rem;
+    }
+
+    .habit-checkbox.compact::after {
+      inset: -10px;
+    }
+
+    .habit-item.checked .habit-checkbox,
+    .habit-checkbox[aria-checked="true"] {
+      background: var(--success);
+      border-color: var(--success);
+      color: var(--success-text);
+    }
+
+    .habit-title { font-weight: 700; font-size: 0.92rem; margin: 0 0 3px 0; }
+    .habit-item.checked .habit-title { text-decoration: line-through; }
+    .habit-sub { font-size: 0.78rem; color: var(--text-secondary); margin: 0; }
+
+    /* ==========================================================================
+       6. TAB 2: 6+1 CIRCUIT & REST TIMER
+       ========================================================================== */
+    .timer-display {
+      font-size: 1.85rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .timer-bar-track {
+      height: 7px;
+      background: var(--bg-surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .timer-bar-fill {
+      height: 100%;
+      background: var(--accent);
+      width: 100%;
+      transition: width 0.25s linear;
+    }
+
+    @keyframes timerPulse {
+      0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--success) 45%, transparent), var(--shadow-card); border-color: var(--success); }
+      50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--success) 20%, transparent), var(--shadow-card); border-color: var(--accent); }
+    }
+
+    .timer-card.timer-done {
+      border-color: var(--success);
+      background: var(--success-soft);
+      animation: timerPulse 0.9s ease-in-out 3;
+    }
+
+    .timer-done-msg {
+      display: none;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--success);
+    }
+
+    .timer-card.timer-done .timer-done-msg {
+      display: block;
+    }
+
+    .focus-pills {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+
+    .focus-pill {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 7px 13px;
+      min-height: 36px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .focus-pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .alert-banner {
+      background: var(--warning-soft);
+      border: 1px solid var(--warning-soft);
+      border-color: color-mix(in srgb, var(--warning) 42%, transparent);
+      border-radius: 14px;
+      padding: 10px 13px;
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+    }
+
+    .tracy-swap-note {
+      background: var(--warning-soft);
+      border: 1px solid var(--warning-soft);
+      border-color: color-mix(in srgb, var(--warning) 38%, transparent);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 0.77rem;
+      margin-bottom: 8px;
+    }
+
+    .superset-group {
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+      margin-bottom: 16px;
+    }
+
+    .superset-label {
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .exercise-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 13px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .ex-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ex-name { font-weight: 800; font-size: 0.94rem; margin: 0 0 3px 0; }
+    .ex-meta { font-size: 0.77rem; color: var(--text-secondary); margin: 0 0 8px 0; }
+
+    .safety-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: var(--success-soft);
+      color: var(--success);
+      margin-bottom: 8px;
+    }
+
+    .set-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 9px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .set-btn {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      border-radius: 9px;
+      padding: 7px 11px;
+      min-height: 36px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .set-btn.done {
+      background: var(--success);
+      color: var(--success-text);
+      border-color: var(--success);
+    }
+
+    /* ==========================================================================
+       7. TAB 3: MEALS & GROCERY
+       ========================================================================== */
+    .plate-guide {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .plate-step {
+      background: var(--bg-surface-2);
+      border-radius: 12px;
+      padding: 9px 10px;
+      font-size: 0.75rem;
+      border: 1px solid var(--border-color);
+    }
+
+    .meal-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .meal-card.locked {
+      border-color: var(--accent);
+    }
+
+    .recipe-drawer {
+      display: none;
+      background: var(--bg-surface-2);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 0.79rem;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+
+    .recipe-drawer.open {
+      display: block;
+    }
+
+    .grocery-cat-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin: 12px 0 4px 0;
+    }
+
+    /* ==========================================================================
+       8. TAB 4: ROADMAP, WAIST SUMMARY & SOUND STUDIO
+       ========================================================================== */
+    .waist-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .waist-stat {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .waist-stat-label {
+      font-size: 0.7rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .waist-stat-val {
+      font-size: 1.15rem;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .theme-option {
+      background: var(--bg-surface-2);
+      border: 2px solid transparent;
+      border-radius: 12px;
+      padding: 10px;
+      text-align: left;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .theme-option.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .theme-swatch {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .audio-status-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .audio-status-pill.warn {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    .audio-status-pill.muted {
+      background: rgba(244, 63, 94, 0.16);
+      color: var(--danger);
+    }
+
+    .event-picker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.8rem;
+    }
+
+    .roadmap-phase {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .milestone-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 7px 0;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.81rem;
+    }
+
+    .milestone-row.done span {
+      text-decoration: line-through;
+      opacity: 0.68;
+    }
+
+    .modal-divider {
+      border: none;
+      border-top: 1px solid var(--border-color);
+      margin: 16px 0 12px 0;
+    }
+
+    .danger-zone {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 12px;
+      border: 1px solid var(--danger);
+      border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+      background: color-mix(in srgb, var(--danger) 8%, transparent);
+    }
+
+    .toast-region {
+      position: fixed;
+      left: 50%;
+      bottom: calc(82px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(10px);
+      z-index: 2200;
+      max-width: min(92vw, 420px);
+      background: var(--bg-surface-2);
+      color: var(--text-primary);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 9px 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast-region.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .toast-region.warn {
+      border-color: var(--warning);
+    }
+
+    .toast-region.error {
+      border-color: var(--danger);
+    }
+
+    @media (min-width: 768px) {
+      .toast-region {
+        bottom: 24px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2100;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="confetti-canvas"></canvas>
+
+  <div class="app-shell">
+    <!-- ======================================================================
+         HEADER
+         ====================================================================== -->
+    <header class="top-header">
+      <div class="header-row">
+        <div>
+          <h1 class="brand-title">⚡ IronStride</h1>
+          <p class="brand-sub">Shoulder-Safe 3x/Week Gym &amp; Visceral Fat Plan</p>
+        </div>
+        <div class="header-actions">
+          <button class="icon-pill-btn" data-action="toggle-mute" id="btn-mute-toggle" aria-label="Toggle Sound" aria-pressed="true">🔊 On</button>
+          <button class="icon-pill-btn" data-action="open-modal" data-modal="sound-modal" aria-haspopup="dialog">🎛️ Sound Studio</button>
+          <button class="icon-pill-btn" data-action="open-modal" data-modal="theme-modal" aria-haspopup="dialog">🎨 Theme</button>
+        </div>
+      </div>
+
+      <div class="badge-strip">
+        <span class="status-badge accent">🏋️ Mon/Wed/Sat Gym</span>
+        <span class="status-badge safe">🛡️ Below-Shoulder Safe</span>
+        <span class="status-badge">💧 Zero Liquid Calories</span>
+        <span class="status-badge">🏓 Sun ~2-Hr Pickleball</span>
+      </div>
+    </header>
+
+    <!-- ======================================================================
+         NAVIGATION (MOBILE BOTTOM BAR / DESKTOP TOP BAR)
+         ====================================================================== -->
+    <nav class="app-nav" role="tablist" aria-label="Main Navigation">
+      <button class="nav-tab active" role="tab" id="nav-tab-week" aria-selected="true" aria-controls="tab-week" data-action="switch-tab" data-tab="tab-week">
+        <span class="nav-icon" aria-hidden="true">✅</span>
+        <span>Week</span>
+      </button>
+      <button class="nav-tab" role="tab" id="nav-tab-circuit" aria-selected="false" aria-controls="tab-circuit" data-action="switch-tab" data-tab="tab-circuit">
+        <span class="nav-icon" aria-hidden="true">🏋️</span>
+        <span>6+1 Circuit</span>
+      </button>
+      <button class="nav-tab" role="tab" id="nav-tab-meals" aria-selected="false" aria-controls="tab-meals" data-action="switch-tab" data-tab="tab-meals">
+        <span class="nav-icon" aria-hidden="true">🥗</span>
+        <span>Meals</span>
+      </button>
+      <button class="nav-tab" role="tab" id="nav-tab-roadmap" aria-selected="false" aria-controls="tab-roadmap" data-action="switch-tab" data-tab="tab-roadmap">
+        <span class="nav-icon" aria-hidden="true">📈</span>
+        <span>Roadmap</span>
+      </button>
+    </nav>
+
+    <main id="app-main">
+      <!-- ======================================================================
+           TAB 1: MON–SUN INTERACTIVE ROUTINE TRACKER
+           ====================================================================== -->
+      <section id="tab-week" class="tab-panel active" role="tabpanel" aria-labelledby="nav-tab-week">
+        <div class="day-strip" id="day-strip"></div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" id="selected-day-heading">Monday</h2>
+              <p style="font-size:0.78rem; color:var(--text-secondary); margin:2px 0 0 0;" id="selected-day-sub"></p>
+            </div>
+            <button class="btn-secondary" data-action="reset-day">↺ Reset Day</button>
+          </div>
+
+          <div class="progress-wrap" id="day-progress-wrap" role="progressbar" aria-label="Daily habit completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill" id="day-progress-bar" style="width: 0%;"></div>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.76rem; color:var(--text-secondary);">
+            <span id="day-progress-text">0 of 4 completed</span>
+            <span id="day-progress-pct" style="font-weight:800; color:var(--accent);">0%</span>
+          </div>
+        </div>
+
+        <!-- Inline Morning Waist Logger (Shown prominently on Mon & Sun) -->
+        <div class="card" id="inline-waist-card" style="display:none;">
+          <div class="card-header">
+            <h2 class="card-title">📏 Morning Waist Measurement (Inches)</h2>
+            <span class="status-badge" id="waist-delta-badge">Log Mon &amp; Sun</span>
+          </div>
+          <p style="font-size:0.77rem; color:var(--text-secondary); margin:0 0 10px 0;">
+            Measure relaxed at the belly button (pre-food, post-bathroom). Skip the scale.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+            <label style="font-size:0.8rem; font-weight:700; display:flex; align-items:center; gap:6px;">
+              Mon Baseline:
+              <input type="number" min="0" step="0.1" inputmode="decimal" class="mini-input" id="waist-mon-input" data-waist-key="mon" placeholder="e.g. 38.0" />
+            </label>
+            <label style="font-size:0.8rem; font-weight:700; display:flex; align-items:center; gap:6px;">
+              Sun Check-In:
+              <input type="number" min="0" step="0.1" inputmode="decimal" class="mini-input" id="waist-sun-input" data-waist-key="sun" placeholder="e.g. 37.6" />
+            </label>
+          </div>
+        </div>
+
+        <div id="day-habits-list"></div>
+      </section>
+
+      <!-- ======================================================================
+           TAB 2: 6+1 FAT-BURNING SUPERSET CIRCUIT + AUDIO REST TIMER
+           ====================================================================== -->
+      <section id="tab-circuit" class="tab-panel" role="tabpanel" aria-labelledby="nav-tab-circuit">
+        <!-- Audio-Cued Rest Timer -->
+        <div class="card timer-card" id="timer-card">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+            <div>
+              <div style="font-size:0.71rem; font-weight:800; color:var(--text-secondary); text-transform:uppercase;">
+                Superset Rest Timer
+              </div>
+              <div class="timer-display" id="timer-display">01:00</div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button class="btn-secondary timer-preset-btn" data-action="set-timer" data-sec="45" aria-pressed="false">45s</button>
+              <button class="btn-secondary timer-preset-btn active-state" data-action="set-timer" data-sec="60" aria-pressed="true">60s</button>
+              <button class="btn-secondary timer-preset-btn" data-action="set-timer" data-sec="90" aria-pressed="false">90s</button>
+              <button class="btn-secondary timer-preset-btn" data-action="set-timer" data-sec="120" aria-pressed="false">120s</button>
+              <button class="btn-primary" data-action="toggle-timer" id="timer-start-btn" aria-pressed="false">▶ Start</button>
+              <button class="btn-secondary" data-action="reset-timer" aria-label="Reset timer">↺</button>
+            </div>
+          </div>
+          <div class="timer-bar-track">
+            <div class="timer-bar-fill" id="timer-bar-fill"></div>
+          </div>
+          <div class="timer-done-msg" id="timer-done-msg">✓ Rest complete — ready for your next set!</div>
+        </div>
+
+        <!-- Left Shoulder Check-In & Deload Mode -->
+        <div class="card" style="padding:13px 14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+            <span style="font-size:0.83rem; font-weight:700;">🛡️ Left Shoulder Check-In:</span>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;" role="group" aria-label="Left Shoulder Check-In Mode">
+              <button class="btn-secondary" data-action="set-shoulder" data-val="good" id="shoulder-good-btn" aria-pressed="true">Feeling Good</button>
+              <button class="btn-secondary" data-action="set-shoulder" data-val="tight" id="shoulder-tight-btn" aria-pressed="false">Mild Tightness</button>
+              <button class="btn-secondary" data-action="set-shoulder" data-val="protect" id="shoulder-protect-btn" aria-pressed="false">Protect Mode</button>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; padding-top:8px; border-top:1px solid var(--border-color);">
+            <span style="font-size:0.82rem; font-weight:700;">🔋 Deload Mode (-30% Volume):</span>
+            <button class="icon-pill-btn" data-action="toggle-deload" id="deload-toggle-btn" aria-pressed="false">OFF</button>
+          </div>
+        </div>
+
+        <div class="alert-banner" id="shoulder-alert-banner" style="display:none;"></div>
+        <div class="alert-banner" id="deload-alert-banner" style="display:none;">
+          <strong>🔋 Deload Week Active:</strong> Target sets are reduced by ~30% and weights should stay light/controlled so your left shoulder and joints recover fully.
+        </div>
+
+        <!-- Session Focus Selector -->
+        <div class="focus-pills" id="workout-focus-pills" role="group" aria-label="Workout session focus">
+          <button class="focus-pill" data-action="set-focus" data-focus="mon" aria-pressed="true">Mon: Crisp Form</button>
+          <button class="focus-pill" data-action="set-focus" data-focus="wed" aria-pressed="false">Wed: Slow 2–3s Lowering Tempo</button>
+          <button class="focus-pill" data-action="set-focus" data-focus="sat" aria-pressed="false">Sat: Progressive Overload</button>
+        </div>
+
+        <div class="card" style="padding:11px 14px;">
+          <div style="font-size:0.81rem; color:var(--text-secondary);" id="workout-focus-banner"></div>
+        </div>
+
+        <div id="workout-circuit-container"></div>
+      </section>
+
+      <!-- ======================================================================
+           TAB 3: RANDOMIZED HAND-PORTION MEAL CYCLER + AUTO GROCERY LIST
+           ====================================================================== -->
+      <section id="tab-meals" class="tab-panel" role="tabpanel" aria-labelledby="nav-tab-meals">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">🥗 Hand-Portion Meal Cycler</h2>
+              <p style="font-size:0.76rem; color:var(--text-secondary); margin:2px 0 0 0;">
+                Zero beans/legumes, pickles, mustard, diced onions, or breakfast eggs/cheese <span style="opacity:0.85;">(peanut butter &amp; tofu/tempeh swaps optional)</span>
+              </p>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn-secondary" data-action="open-grocery" aria-haspopup="dialog">🛒 Auto Grocery List</button>
+              <button class="btn-primary" data-action="randomize-meals">🎲 Randomize Unlocked</button>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:8px; padding-top:8px; border-top:1px solid var(--border-color);">
+            <span style="font-size:0.82rem; font-weight:700;">🌱 Tracy Vegetarian Swap (Tofu / Tempeh / Plant Grounds)</span>
+            <button class="icon-pill-btn" data-action="toggle-tracy" id="tracy-toggle-btn" aria-pressed="false">OFF</button>
+          </div>
+
+          <div class="plate-guide">
+            <div class="plate-step"><strong>1st (Insulin Buffer):</strong> 🥦 2 Fists Veggies + 🍗 1–2 Palms Protein</div>
+            <div class="plate-step"><strong>2nd (Energy):</strong> 🍚 1 Fist Carbs (Oats, Rice, Potatoes, Fruit)</div>
+            <div class="plate-step"><strong>3rd (Satiety):</strong> 🥑 1 Thumb Healthy Fat (Olive Oil, Avocado, Nuts)</div>
+            <div class="plate-step"><strong>Drinks:</strong> 💧 Zero Liquid Calories (Water, Sparkling+Lime, Unsweet)</div>
+          </div>
+        </div>
+
+        <div id="meal-slots-container"></div>
+      </section>
+
+      <!-- ======================================================================
+           TAB 4: 6-MONTH LONG-TERM ROADMAP & WAIST LOG
+           ====================================================================== -->
+      <section id="tab-roadmap" class="tab-panel" role="tabpanel" aria-labelledby="nav-tab-roadmap">
+        <!-- Visual Waist Progress Summary Card -->
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">📏 Waist Progress Summary</h2>
+            <span class="status-badge" id="roadmap-waist-badge">Log on Mon/Sun</span>
+          </div>
+          <div class="waist-summary-grid">
+            <div class="waist-stat">
+              <div class="waist-stat-label">Mon Baseline</div>
+              <div class="waist-stat-val" id="summary-waist-mon">—</div>
+            </div>
+            <div class="waist-stat">
+              <div class="waist-stat-label">Latest Check-In</div>
+              <div class="waist-stat-val" id="summary-waist-sun">—</div>
+            </div>
+            <div class="waist-stat">
+              <div class="waist-stat-label">Change</div>
+              <div class="waist-stat-val" id="summary-waist-diff">—</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">🗓️ 6-Month Sustainability Roadmap</h2>
+              <p style="font-size:0.77rem; color:var(--text-secondary); margin:2px 0 0 0;">
+                Check off milestones as you lock in each phase for long-term visceral fat loss.
+              </p>
+            </div>
+            <span class="status-badge accent" id="roadmap-progress-badge">0 / 12</span>
+          </div>
+        </div>
+
+        <div id="roadmap-phases-container"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Live Status Toast (non-blocking announcements for timer, backup, copy, save warnings) -->
+  <div id="app-live-toast" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ========================================================================
+       MODAL 1: THEME SWITCHER (6 THEMES)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="theme-modal" role="dialog" aria-modal="true" aria-labelledby="theme-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3 id="theme-modal-title" style="margin:0; font-size:1rem;">🎨 Choose IronStride Theme</h3>
+        <button class="close-btn" data-action="close-modal" data-modal="theme-modal" aria-label="Close theme switcher">✕</button>
+      </div>
+      <div class="theme-grid" id="theme-options">
+        <button class="theme-option" data-action="set-theme" data-theme-val="midnight" aria-pressed="false"><span class="theme-swatch" style="background:#38bdf8"></span> Midnight Slate</button>
+        <button class="theme-option" data-action="set-theme" data-theme-val="solar" aria-pressed="false"><span class="theme-swatch" style="background:#f97316"></span> Solar Flare</button>
+        <button class="theme-option" data-action="set-theme" data-theme-val="emerald" aria-pressed="false"><span class="theme-swatch" style="background:#10b981"></span> Emerald Dojo</button>
+        <button class="theme-option" data-action="set-theme" data-theme-val="daylight" aria-pressed="false"><span class="theme-swatch" style="background:#0369a1"></span> Clean Daylight</button>
+        <button class="theme-option" data-action="set-theme" data-theme-val="court" aria-pressed="false"><span class="theme-swatch" style="background:#bef264"></span> Electric Court</button>
+        <button class="theme-option" data-action="set-theme" data-theme-val="sunset" aria-pressed="false"><span class="theme-swatch" style="background:#fbbf24"></span> Sunset Horizon</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: SOUND STUDIO (VIEWPORT-CLAMPED)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="sound-modal" role="dialog" aria-modal="true" aria-labelledby="sound-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <h3 id="sound-modal-title" style="margin:0; font-size:1rem;">🎛️ Sound Studio</h3>
+          <span class="audio-status-pill" id="audio-status-pill">Tap to Unlock</span>
+        </div>
+        <button class="close-btn" data-action="close-modal" data-modal="sound-modal" aria-label="Close Sound Studio">✕</button>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="font-size:0.82rem; font-weight:700;">Master Sound</span>
+        <button class="icon-pill-btn" data-action="toggle-mute" id="studio-mute-btn" aria-pressed="true">🔊 Enabled</button>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:var(--text-secondary); margin-bottom:4px;">
+          <label for="volume-slider">Master Volume</label>
+          <span id="volume-pct-label">80%</span>
+        </div>
+        <input type="range" id="volume-slider" min="10" max="100" value="80" style="width:100%; accent-color:var(--accent);" />
+      </div>
+
+      <div style="font-size:0.78rem; font-weight:700; color:var(--text-secondary); margin-bottom:6px;">Sound Packs:</div>
+      <div class="theme-grid" id="sound-pack-options" style="margin-bottom:14px;">
+        <button class="theme-option" data-action="set-pack" data-pack="arcade" aria-pressed="false">👾 Arcade Crisp</button>
+        <button class="theme-option" data-action="set-pack" data-pack="gym" aria-pressed="false">🔔 Gym Bell</button>
+        <button class="theme-option" data-action="set-pack" data-pack="zen" aria-pressed="false">🧘 Zen Chime</button>
+        <button class="theme-option" data-action="set-pack" data-pack="minimal" aria-pressed="false">✨ Minimal Click</button>
+      </div>
+
+      <div style="font-size:0.78rem; font-weight:700; color:var(--text-secondary); margin-bottom:4px;">Preview Sound Events:</div>
+      <div class="event-picker-row">
+        <span>Check-Off</span>
+        <button class="btn-secondary" data-action="test-event-sound" data-event="check">Test ▶</button>
+      </div>
+      <div class="event-picker-row">
+        <span>Timer Beep</span>
+        <button class="btn-secondary" data-action="test-event-sound" data-event="beep">Test ▶</button>
+      </div>
+      <div class="event-picker-row">
+        <span>Meal Shuffle</span>
+        <button class="btn-secondary" data-action="test-event-sound" data-event="shuffle">Test ▶</button>
+      </div>
+      <div class="event-picker-row">
+        <span>100% Fanfare</span>
+        <button class="btn-secondary" data-action="test-event-sound" data-event="celebration">Test ▶</button>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px; margin-top:14px;">
+        <button class="btn-primary" data-action="reset-test-audio" style="justify-content:center;">
+          🔄 Reset &amp; Test Audio
+        </button>
+      </div>
+      <p style="font-size:0.73rem; color:var(--text-muted); margin:10px 0 0 0;">
+        📱 <strong>iPhone Tip:</strong> Ensure your side Silent/Ring switch is not muted to hear Web Audio in Safari.
+      </p>
+
+      <hr class="modal-divider" />
+      <div style="font-size:0.78rem; font-weight:800; color:var(--text-secondary); margin-bottom:8px;">Data &amp; Backup (Local Device)</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px;">
+        <button class="btn-secondary" data-action="export-json" style="justify-content:center;">📤 Export JSON</button>
+        <button class="btn-secondary" data-action="import-json" style="justify-content:center;">📥 Import JSON</button>
+      </div>
+      <input type="file" id="import-json-input" accept="application/json,.json" style="display:none;" />
+      <button class="btn-secondary" data-action="reset-week" id="reset-week-btn" style="width:100%; justify-content:center;">
+        ↺ Reset Week (Keep Waist, Meals &amp; Roadmap)
+      </button>
+
+      <div class="danger-zone">
+        <div style="font-size:0.72rem; font-weight:700; color:var(--danger); margin-bottom:6px;">
+          ⚠️ Danger Zone — clears all saved progress, logs, waist entries, and settings.
+        </div>
+        <button class="btn-secondary" data-action="reset-app-data" id="reset-app-data-btn" style="width:100%; justify-content:center; color:var(--danger); border-color:var(--danger);">
+          🗑️ Reset App Data
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 3: AUTO GROCERY LIST (CATEGORIZED)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="grocery-modal" role="dialog" aria-modal="true" aria-labelledby="grocery-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3 id="grocery-modal-title" style="margin:0; font-size:1rem;">🛒 Auto Grocery List</h3>
+        <button class="close-btn" data-action="close-modal" data-modal="grocery-modal" aria-label="Close grocery list">✕</button>
+      </div>
+      <p style="font-size:0.77rem; color:var(--text-secondary); margin:0 0 8px 0;">
+        Aggregated from your active Breakfast, Lunch, Dinner &amp; Hydration selections.
+      </p>
+      <div id="grocery-items-list"></div>
+      <div style="margin-top:14px; display:flex; justify-content:flex-end;">
+        <button class="btn-secondary" data-action="copy-grocery" id="copy-grocery-btn">📋 Copy List</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 4: 100% DAY CELEBRATION
+       ======================================================================== -->
+  <div class="modal-backdrop" id="celebration-modal" role="dialog" aria-modal="true" aria-labelledby="celebration-modal-title">
+    <div class="modal-sheet" style="text-align:center; border:2px solid var(--success); max-width:360px;">
+      <div style="font-size:2.8rem; margin-bottom:6px;" aria-hidden="true">🏆</div>
+      <h2 id="celebration-modal-title" style="margin:0 0 6px 0; font-size:1.25rem;">100% Day Complete!</h2>
+      <p style="font-size:0.84rem; color:var(--text-secondary); margin:0 0 16px 0;" id="celebration-msg"></p>
+      <button class="btn-primary" data-action="close-modal" data-modal="celebration-modal" style="width:100%; justify-content:center;">
+        Keep Striding 🚀
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ======================================================================
+         1. CONSTANTS & DATA
+         ====================================================================== */
+      const STORAGE_KEY = 'ironstride_v4_state';
+
+      const SOUND_RECIPES = {
+        coin:    [{ f: 987.77, d: 0.08, t: 'square', w: 0 }, { f: 1318.5, d: 0.18, t: 'square', w: 0.07 }],
+        blip:    [{ f: 620, d: 0.06, t: 'square', w: 0 }],
+        bell:    [{ f: 1046.5, d: 0.34, t: 'triangle', w: 0 }],
+        beep:    [{ f: 740, d: 0.07, t: 'triangle', w: 0 }],
+        bowl:    [{ f: 432, d: 0.42, t: 'sine', w: 0 }],
+        chime:   [{ f: 587.33, d: 0.12, t: 'sine', w: 0 }, { f: 880, d: 0.22, t: 'sine', w: 0.08 }],
+        click:   [{ f: 820, d: 0.04, t: 'sine', w: 0 }],
+        fanfare: [
+          { f: 523.25, d: 0.12, t: 'triangle', w: 0 },
+          { f: 659.25, d: 0.12, t: 'triangle', w: 0.1 },
+          { f: 783.99, d: 0.12, t: 'triangle', w: 0.2 },
+          { f: 1046.5, d: 0.34, t: 'triangle', w: 0.3 }
+        ]
+      };
+
+      const PACK_PRESETS = {
+        arcade:  { check: 'coin',  beep: 'blip',  shuffle: 'blip',  celebration: 'fanfare' },
+        gym:     { check: 'bell',  beep: 'beep',  shuffle: 'beep',  celebration: 'bell' },
+        zen:     { check: 'bowl',  beep: 'chime', shuffle: 'chime', celebration: 'bowl' },
+        minimal: { check: 'click', beep: 'click', shuffle: 'click', celebration: 'chime' }
+      };
+
+      const FOCUS_BANNERS = {
+        mon: '<strong>Monday Focus (Crisp Form):</strong> Lock in 45° elbow tuck on presses, horizontal pulls, and controlled depth on squats.',
+        wed: '<strong>Wednesday Focus (Slow 2–3s Lowering Tempo):</strong> Lower every rep for a full 2–3 seconds to protect your left shoulder and maximize muscle retention.',
+        sat: '<strong>Saturday Focus (Progressive Overload):</strong> Add +1 rep per set or +2.5–5 lbs where form stays strict and completely pain-free.'
+      };
+
+      const DAYS_DATA = [
+        {
+          id: 'mon', short: 'Mon', tag: 'Gym #1',
+          heading: 'Monday — Gym Session #1 & Baseline',
+          sub: '55–60m Below-Shoulder Gym + Morning Waist Check + Baseline Steps',
+          habits: [
+            { id: 'mon-waist', title: 'Morning Baseline Waist Check', sub: 'Measure relaxed at belly button (pre-food, post-bathroom) and log above.' },
+            { id: 'mon-gym', title: 'Gym Session #1 (55–60 min • Below-Shoulder Safe)', sub: 'Complete all 3 non-competing supersets + Dead Bug core finisher.', jumpTab: 'tab-circuit' },
+            { id: 'mon-meals', title: 'Zero Liquid Calories + Hand-Portion Meals (Kitchen Closed)', sub: 'Veggies & protein FIRST, carbs last. Brush teeth right after dinner.', jumpTab: 'tab-meals' },
+            { id: 'mon-walk-sleep', title: '10–15m Post-Dinner Walk + Observe Baseline Steps + Sleep Anchor', sub: 'Fixed wake time, morning light, 1:00 PM caffeine cutoff, 7–8h sleep.' }
+          ]
+        },
+        {
+          id: 'tue', short: 'Tue', tag: 'Walk',
+          heading: 'Tuesday — Active Recovery & Brisk Walk',
+          sub: '35–45m Brisk Conversational Walk + Day 2 Baseline Steps',
+          habits: [
+            { id: 'tue-walk', title: 'Active Recovery: 35–45m Brisk Conversational Walk', sub: 'Steady Zone 2 pace — avoid HIIT/sprints to keep cortisol low.' },
+            { id: 'tue-meals', title: 'Zero Liquid Calories + Hand-Portion Meals + Kitchen Closed', sub: 'Veggies & protein first; double-batch leftover lunch; no late snacks.', jumpTab: 'tab-meals' },
+            { id: 'tue-steps-sleep', title: 'Post-Meal Walks (Lunch & Dinner) + Day 2 Baseline Steps + Sleep Anchor', sub: 'Record Day 2 normal steps; 1:00 PM caffeine cutoff & 7–8h sleep.' }
+          ]
+        },
+        {
+          id: 'wed', short: 'Wed', tag: 'Gym #2',
+          heading: 'Wednesday — Gym Session #2 (Slow Tempo)',
+          sub: 'Slow 2–3s Lowering Tempo + Step Ramp-Up #1 (+2,000 Steps)',
+          habits: [
+            { id: 'wed-gym', title: 'Gym Session #2 (Slow 2–3s Lowering Tempo)', sub: 'Control every eccentric phase for 2–3 seconds to protect your shoulder.', jumpTab: 'tab-circuit' },
+            { id: 'wed-steps', title: 'Step Ramp-Up #1 (+2,000 Steps Above Baseline) + Post-Dinner Walk', sub: '10–15m easy conversational walk within 30 min after dinner.' },
+            { id: 'wed-meals', title: 'Zero Liquid Calories + Repeat Meals + Kitchen Closed', sub: 'Veggies & protein first; box half of dinner for Thursday lunch.', jumpTab: 'tab-meals' },
+            { id: 'wed-sleep', title: 'Sleep & Cortisol Anchor', sub: 'Consistent wake time, 1:00 PM caffeine cutoff, screens off 30m pre-bed.' }
+          ]
+        },
+        {
+          id: 'thu', short: 'Thu', tag: 'Walks',
+          heading: 'Thursday — Active Recovery & Post-Meal Walks',
+          sub: 'Three 10–15m Post-Meal Walks + Hold +2,000 Step Target',
+          habits: [
+            { id: 'thu-walks', title: 'Active Recovery: Three 10–15m Post-Meal Walks', sub: 'Easy walks after breakfast, lunch, and dinner to blunt glucose spikes.' },
+            { id: 'thu-steps', title: 'Hold +2,000 Step Target Above Baseline', sub: 'Steady low-impact NEAT movement.' },
+            { id: 'thu-meals', title: 'Zero Liquid Calories + Hand-Portion Meals + Kitchen Closed', sub: '2 fists veggies + 1–2 palms protein first; brush teeth after dinner.', jumpTab: 'tab-meals' },
+            { id: 'thu-sleep', title: 'Sleep & Cortisol Reset (4-7 Breathing Wind-Down)', sub: '5-min 4-count inhale / 7-count exhale before sleep; 7–8h rest.' }
+          ]
+        },
+        {
+          id: 'fri', short: 'Fri', tag: 'Recover',
+          heading: 'Friday — Active Recovery & Weekend Guardrails',
+          sub: 'Pre-Weekend Step Hold (+2,000) + Zero Weekend Liquid Drift',
+          habits: [
+            { id: 'fri-steps', title: 'Active Recovery + Pre-Weekend Step Hold (+2,000)', sub: 'Stay fresh for Saturday’s progressive gym session.' },
+            { id: 'fri-walks', title: 'Post-Meal Walks (Lunch & Dinner)', sub: '10–15m easy walks to keep evening insulin low.' },
+            { id: 'fri-meals', title: 'Zero Liquid Calories (No Alcohol/Soda) + Repeat Meals + Kitchen Closed', sub: 'Sparkling water + lime; zero late-night grazing.', jumpTab: 'tab-meals' },
+            { id: 'fri-sleep', title: 'Consistent Sleep Anchor', sub: 'Keep weekday bedtime steady for 7–8h sleep.' }
+          ]
+        },
+        {
+          id: 'sat', short: 'Sat', tag: 'Gym #3',
+          heading: 'Saturday — Gym Session #3 (Progressive)',
+          sub: 'Weekend Progressive Overload + Step Ramp-Up #2 (+3,000 Steps)',
+          habits: [
+            { id: 'sat-gym', title: 'Gym Session #3 (Weekend Progressive Overload)', sub: 'Add +1 rep per set or +2.5–5 lbs where form stays pain-free.', jumpTab: 'tab-circuit' },
+            { id: 'sat-steps', title: 'Step Ramp-Up #2 (+3,000 Over Baseline) + Post-Dinner Walk', sub: 'Hit +3,000 steps over Mon–Tue average.' },
+            { id: 'sat-meals', title: 'Zero Liquid Calories + Hand-Portion Meals + Fixed Wake Time', sub: 'Avoid weekend sleep-in jetlag; veggies & protein first.', jumpTab: 'tab-meals' },
+            { id: 'sat-sleep', title: 'Sleep Anchor & Kitchen Closed', sub: 'Brush teeth after dinner; 7–8h sleep ahead of Sunday pickleball.' }
+          ]
+        },
+        {
+          id: 'sun', short: 'Sun', tag: 'Pickleball',
+          heading: 'Sunday — ~2-Hr Pickleball & Week 2 Prep',
+          sub: 'Day 7 Morning Waist Check + ~2-Hour Aerobic Court Session + Batch Prep',
+          habits: [
+            { id: 'sun-waist', title: 'Day 7 Morning Waist Check & Week 2 Batch Prep', sub: 'Log Sunday waist above and batch-cook Mon/Tue protein & veggies.', jumpTab: 'tab-meals' },
+            { id: 'sun-pickleball', title: '🏓 Sunday Pickleball (~2 Hours Aerobic Court Session!)', sub: 'Major low-impact Zone 2 fat-burning workout without joint stress.' },
+            { id: 'sun-meals', title: 'Zero Liquid Calories + Hand-Portion Meals + Kitchen Closed', sub: 'Stay hydrated with water/sparkling + lime; veggies & protein first.' },
+            { id: 'sun-sleep', title: 'Light Mobility & Monday Sleep Lock-In', sub: 'Gentle below-shoulder mobility; screens off 30m pre-bed for 7–8h sleep.' }
+          ]
+        }
+      ];
+
+      const WORKOUT_SUPERSETS = [
+        {
+          group: 'Superset 1 • Upper Push + Lower Quad',
+          exercises: [
+            {
+              id: 'ex-1a',
+              name: '1A. Low Incline Dumbbell Press',
+              setsReps: '3 sets × 10–15 reps',
+              defaultSets: 3,
+              safety: '🛡️ Bench 1–2 notches up • Elbows tucked 45° arrow (never T)',
+              cues: 'Retract shoulder blades into pad and press smoothly below shoulder height.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=44s',
+              timeLabel: '0:44',
+              tightSwap: {
+                name: '1A. Dumbbell Floor Press (Shoulder-Safe Swap)',
+                setsReps: '3 sets × 10–15 reps',
+                safety: '🛡️ Flat on floor • Elbows stop safely at floor • 45° arrow tuck',
+                cues: 'Lie flat on the floor with knees bent. Lower until triceps gently touch the floor to protect the front of your left shoulder.',
+                url: 'https://www.youtube.com/results?search_query=dumbbell+floor+press+form+tucked+elbows',
+                timeLabel: 'Form Search'
+              }
+            },
+            {
+              id: 'ex-1b',
+              name: '1B. Goblet Squat',
+              setsReps: '3 sets × 8–10 reps',
+              defaultSets: 3,
+              safety: '🛡️ Weight tight to chest • Brace core • Upright torso',
+              cues: 'Use your most natural foot width and sit smoothly between your heels.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=174s',
+              timeLabel: '2:54'
+            }
+          ]
+        },
+        {
+          group: 'Superset 2 • Horizontal Pull + Posterior Chain',
+          exercises: [
+            {
+              id: 'ex-2a',
+              name: '2A. Waist-Height Inverted Row',
+              setsReps: '3 sets × 10–15 reps',
+              defaultSets: 3,
+              safety: '🛡️ Horizontal pull replacing overhead pull-ups',
+              cues: 'Keep body rigid like a plank, pull lower chest to bar, and squeeze shoulder blades.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=297s',
+              timeLabel: '4:57'
+            },
+            {
+              id: 'ex-2b',
+              name: '2B. Dumbbell Romanian Deadlift (RDL)',
+              setsReps: '3 sets × 8–10 reps',
+              defaultSets: 3,
+              safety: '🛡️ Hip hinge • Soft knees • Weights close to shins',
+              cues: 'Push hips back until deep hamstring stretch—never round your lower back.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=385s',
+              timeLabel: '6:25'
+            }
+          ]
+        },
+        {
+          group: 'Superset 3 • Mid-Back Row + Below-Shoulder Delts',
+          exercises: [
+            {
+              id: 'ex-3a',
+              name: '3A. Wide-Grip Seated Cable Row',
+              setsReps: '3 sets × 10–15 reps',
+              defaultSets: 3,
+              safety: '🛡️ Pull to lower chest + 3–5 scapular squeezes • Zero overhead reach',
+              cues: 'Lead elbows back in an arrow toward lower ribs and pause to squeeze mid-back.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=476s',
+              timeLabel: '7:56'
+            },
+            {
+              id: 'ex-3b',
+              name: '3B. Below-Shoulder Incline Lateral Raise Superset',
+              setsReps: '2 sets × Failure (light 10–25 lb DBs)',
+              defaultSets: 2,
+              safety: '🛡️ Chest-supported & back-supported • STOP strictly below shoulder line',
+              cues: 'Perform back-supported Y-raise, then flip chest-down; stop below 90°.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=561s',
+              timeLabel: '9:21'
+            }
+          ]
+        },
+        {
+          group: 'Finisher +1 • Core Stability',
+          exercises: [
+            {
+              id: 'ex-core',
+              name: '+1. Below-Shoulder Dead Bug',
+              setsReps: '3 sets × 10 reps / side',
+              defaultSets: 3,
+              safety: '🛡️ Lower back flat on mat • Arms stop at shoulder level',
+              cues: 'Exhale slowly while extending opposite arm and leg with zero low-back arch.',
+              url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=632s',
+              timeLabel: '10:32'
+            }
+          ]
+        }
+      ];
+
+      // STRICT DIETARY RULES: NO beans/legumes, NO pickles, NO mustard, NO diced onions, NO breakfast eggs/cheese.
+      const MEAL_SLOTS = [
+        {
+          slotId: 'breakfast',
+          slotTitle: 'Breakfast (Egg-Free & Cheese-Free)',
+          options: [
+            {
+              name: 'Oatmeal + Banana + Natural Peanut Butter',
+              portions: '1 palm plain Greek yogurt stirred in + 1 fist oats + banana + 1 thumb peanut butter',
+              tracy: 'Naturally vegetarian—3-minute weekday staple.',
+              steps: '1. Microwave 1 fist rolled oats with water (90s). 2. Stir in 1 palm plain Greek yogurt. 3. Top with sliced banana & 1 thumb peanut butter.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=3+minute+protein+oatmeal+banana+peanut+butter',
+              groceries: [
+                { cat: 'Produce', item: 'Bananas' },
+                { cat: 'Protein', item: 'Plain 0% Greek yogurt' },
+                { cat: 'Pantry/Grains', item: 'Rolled oats' },
+                { cat: 'Pantry/Grains', item: 'Natural peanut butter' }
+              ]
+            },
+            {
+              name: 'Plain Greek Yogurt + Granola + Diced Apple',
+              portions: '2 palms 0% plain Greek yogurt + 1 fist diced apple & granola + 1 thumb walnuts',
+              tracy: 'Naturally vegetarian—2-minute no-cook bowl.',
+              steps: '1. Spoon 2 palms plain 0% Greek yogurt into a bowl with cinnamon. 2. Top with diced apple, low-sugar granola, and chopped walnuts.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=greek+yogurt+apple+cinnamon+granola+bowl',
+              groceries: [
+                { cat: 'Produce', item: 'Apples' },
+                { cat: 'Protein', item: 'Plain 0% Greek yogurt' },
+                { cat: 'Pantry/Grains', item: 'Low-sugar granola' },
+                { cat: 'Pantry/Grains', item: 'Walnuts' }
+              ]
+            },
+            {
+              name: 'High-Fiber Cereal + Sliced Banana + Almonds',
+              portions: '1–2 palms high-protein almond/soy milk + 1 fist high-fiber cereal + banana + 1 thumb almonds',
+              tracy: 'Naturally vegetarian—2-minute crisp breakfast.',
+              steps: '1. Pour 1 fist high-fiber cereal into a bowl. 2. Add unsweetened high-protein milk, sliced banana, and 1 thumb sliced almonds.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=healthy+high+fiber+cereal+banana+almonds',
+              groceries: [
+                { cat: 'Produce', item: 'Bananas' },
+                { cat: 'Protein', item: 'High-protein unsweetened milk' },
+                { cat: 'Pantry/Grains', item: 'High-fiber cereal' },
+                { cat: 'Pantry/Grains', item: 'Sliced almonds' }
+              ]
+            },
+            {
+              name: 'Berry Protein Chia Bowl with Plain Yogurt & Walnuts',
+              portions: '2 palms plain Greek yogurt + 1 fist mixed berries + 1 tbsp chia seeds + 1 thumb walnuts',
+              tracy: 'Naturally vegetarian—high-fiber antioxidant bowl.',
+              steps: '1. Stir 1 tbsp chia seeds into 2 palms plain Greek yogurt. 2. Top with 1 fist fresh berries and 1 thumb chopped walnuts.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=greek+yogurt+chia+berry+walnut+bowl',
+              groceries: [
+                { cat: 'Produce', item: 'Mixed berries' },
+                { cat: 'Protein', item: 'Plain 0% Greek yogurt' },
+                { cat: 'Pantry/Grains', item: 'Chia seeds' },
+                { cat: 'Pantry/Grains', item: 'Walnuts' }
+              ]
+            }
+          ]
+        },
+        {
+          slotId: 'lunch',
+          slotTitle: 'Lunch (Double-Batch Repeat)',
+          options: [
+            {
+              name: 'Chicken & Steamed Broccoli Bowl',
+              tracyName: 'Baked Garlic Tofu & Steamed Broccoli Bowl',
+              portions: '2 fists steamed broccoli + 2 palms chicken + 1 fist jasmine rice + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Baked garlic-herb tofu cubes.',
+              steps: '1. Steam broccoli florets (2 min). 2. Reheat 2 palms batch-cooked chicken (or tofu) & 1 fist rice (90s). 3. Drizzle 1 thumb olive oil & eat veggies/protein first.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=easy+chicken+broccoli+rice+meal+prep+bowl',
+              groceries: [
+                { cat: 'Produce', item: 'Broccoli florets' },
+                { cat: 'Protein', item: 'Chicken breast (or Firm tofu)' },
+                { cat: 'Pantry/Grains', item: 'Jasmine rice pouches' },
+                { cat: 'Pantry/Grains', item: 'Olive oil' }
+              ]
+            },
+            {
+              name: 'Leftover Ground Turkey Skillet + Brussels Sprouts',
+              tracyName: 'Leftover Plant-Based Grounds + Brussels Sprouts',
+              portions: '2 fists roasted Brussels sprouts + 2 palms ground turkey + 1 fist brown rice + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Seasoned plant-based grounds.',
+              steps: '1. Reheat last night’s double-batch turkey (or plant grounds) and Brussels sprouts (2 min). 2. Eat veggies & protein first, then 1 fist brown rice.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=ground+turkey+brussels+sprouts+skillet+quick',
+              groceries: [
+                { cat: 'Produce', item: 'Brussels sprouts' },
+                { cat: 'Protein', item: 'Lean ground turkey (or Plant grounds)' },
+                { cat: 'Pantry/Grains', item: 'Brown rice pouches' }
+              ]
+            },
+            {
+              name: 'Rotisserie Chicken & Crunchy Slaw Bowl + Jasmine Rice',
+              tracyName: 'Seared Tempeh & Crunchy Slaw Bowl + Jasmine Rice',
+              portions: '2 fists bagged broccoli slaw + 2 palms shredded chicken + 1 fist jasmine rice + 1 thumb avocado',
+              tracy: 'Tracy Swap: Pan-seared seasoned tempeh strips.',
+              steps: '1. Toss 2 fists bagged broccoli slaw with fresh lemon/vinegar. 2. Top with 2 palms rotisserie chicken (or tempeh), 1 fist microwave jasmine rice, and sliced avocado.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=rotisserie+chicken+broccoli+slaw+rice+bowl',
+              groceries: [
+                { cat: 'Produce', item: 'Bagged broccoli slaw' },
+                { cat: 'Produce', item: 'Avocado' },
+                { cat: 'Protein', item: 'Rotisserie chicken (or Tempeh)' },
+                { cat: 'Pantry/Grains', item: 'Jasmine rice pouches' }
+              ]
+            },
+            {
+              name: 'Lemon-Herb Chicken + Roasted Carrots & Celery',
+              tracyName: 'Lemon-Herb Baked Tofu + Roasted Carrots & Celery',
+              portions: '2 fists carrots & celery + 2 palms lemon-herb chicken + 1 fist quinoa + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Lemon-herb baked tofu.',
+              steps: '1. Eat crunchy celery & roasted carrots first. 2. Reheat 2 palms lemon-herb chicken (or tofu) with 1 fist pre-cooked quinoa.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=lemon+herb+chicken+roasted+carrots+meal+prep',
+              groceries: [
+                { cat: 'Produce', item: 'Baby carrots' },
+                { cat: 'Produce', item: 'Celery' },
+                { cat: 'Produce', item: 'Lemons' },
+                { cat: 'Protein', item: 'Chicken breast (or Firm tofu)' },
+                { cat: 'Pantry/Grains', item: 'Pre-cooked quinoa' }
+              ]
+            }
+          ]
+        },
+        {
+          slotId: 'dinner',
+          slotTitle: 'Dinner (Double-Batch Prep)',
+          options: [
+            {
+              name: 'Double-Batch Grilled Chicken & Roasted Asparagus',
+              tracyName: 'Double-Batch Baked Tofu & Roasted Asparagus',
+              portions: '2 fists roasted asparagus + 2 palms chicken + 1 fist baby potatoes + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Baked tofu steaks roasted on the same sheet pan.',
+              steps: '1. Toss asparagus & halved baby potatoes with olive oil & garlic. 2. Roast/air-fry with chicken (or tofu) at 400°F for 12–14m. 3. Box half for tomorrow’s lunch.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=sheet+pan+chicken+asparagus+baby+potatoes',
+              groceries: [
+                { cat: 'Produce', item: 'Asparagus' },
+                { cat: 'Produce', item: 'Baby potatoes' },
+                { cat: 'Protein', item: 'Chicken breast (or Firm tofu)' },
+                { cat: 'Pantry/Grains', item: 'Olive oil' }
+              ]
+            },
+            {
+              name: 'Double-Batch Ground Turkey Skillet & Brussels Sprouts',
+              tracyName: 'Double-Batch Plant Grounds & Brussels Sprouts',
+              portions: '2 fists halved Brussels sprouts + 2 palms ground turkey + 1 fist rice + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Plant-based grounds sautéed with garlic & herbs.',
+              steps: '1. Brown turkey (or plant grounds) in olive oil (4m). 2. Add halved Brussels sprouts & garlic powder until tender (5m). 3. Serve with 1 fist rice; box half.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=one+pan+ground+turkey+brussels+sprouts+skillet',
+              groceries: [
+                { cat: 'Produce', item: 'Brussels sprouts' },
+                { cat: 'Protein', item: 'Lean ground turkey (or Plant grounds)' },
+                { cat: 'Pantry/Grains', item: 'Jasmine rice pouches' }
+              ]
+            },
+            {
+              name: 'Double-Batch Baked Turkey Meatballs & Roasted Carrots',
+              tracyName: 'Double-Batch Plant Meatballs & Roasted Carrots',
+              portions: '2 fists roasted carrots + 2 palms turkey meatballs + 1 fist rice + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Plant-based meatballs roasted alongside carrots.',
+              steps: '1. Bake lean turkey meatballs (or plant meatballs) and baby carrots at 400°F for 15m. 2. Eat veggies & meatballs first, then 1 fist rice; box half.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=baked+turkey+meatballs+roasted+carrots+sheet+pan',
+              groceries: [
+                { cat: 'Produce', item: 'Baby carrots' },
+                { cat: 'Protein', item: 'Turkey meatballs (or Plant meatballs)' },
+                { cat: 'Pantry/Grains', item: 'Jasmine rice pouches' }
+              ]
+            },
+            {
+              name: '5-Min Garlic Shrimp & Zucchini Skillet over Farro',
+              tracyName: '5-Min Garlic Tempeh & Zucchini Skillet over Farro',
+              portions: '2 fists pre-cut zucchini & bell peppers + 2 palms peeled shrimp + 1 fist microwave farro + 1 thumb olive oil',
+              tracy: 'Tracy Swap: Garlic-herb tempeh cubes sautéed with zucchini.',
+              steps: '1. Sauté zucchini & bell peppers in olive oil (2m). 2. Add peeled shrimp (or tempeh) + garlic powder (3m until pink). 3. Serve over 1 fist microwave farro; box half.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=5+minute+garlic+shrimp+zucchini+skillet',
+              groceries: [
+                { cat: 'Produce', item: 'Zucchini & bell peppers' },
+                { cat: 'Protein', item: 'Peeled shrimp (or Tempeh)' },
+                { cat: 'Pantry/Grains', item: 'Microwave farro pouch' }
+              ]
+            }
+          ]
+        },
+        {
+          slotId: 'hydration',
+          slotTitle: 'Hydration & Kitchen Close',
+          options: [
+            {
+              name: 'Sparkling Water + Fresh Lime & Immediate Toothbrush',
+              portions: '0 liquid calories • Closes kitchen right after dinner',
+              tracy: 'Zero-calorie evening anchor.',
+              steps: '1. Pour chilled sparkling water over ice with fresh lime. 2. Brush teeth right after dinner so late-night snacking is off the table.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=sparkling+water+lime+mocktail+zero+calorie',
+              groceries: [
+                { cat: 'Produce', item: 'Fresh limes' },
+                { cat: 'Pantry/Grains', item: 'Sparkling water' }
+              ]
+            },
+            {
+              name: 'Unsweetened Herbal Peppermint Tea',
+              portions: '0 liquid calories • Low-cortisol wind-down',
+              tracy: 'Caffeine-free evening ritual after your post-dinner walk.',
+              steps: '1. Steep unsweetened peppermint tea while dimming lights 30m before bed.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=peppermint+herbal+tea+benefits+sleep',
+              groceries: [
+                { cat: 'Pantry/Grains', item: 'Peppermint tea bags' }
+              ]
+            },
+            {
+              name: 'Chilled Cucumber-Mint Infused Water',
+              portions: '0 liquid calories • Refreshing all-day hydration',
+              tracy: 'Zero-calorie hydration pitcher.',
+              steps: '1. Add sliced cucumber and fresh mint leaves to a pitcher of cold water.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=cucumber+mint+infused+water',
+              groceries: [
+                { cat: 'Produce', item: 'Cucumber & fresh mint' }
+              ]
+            },
+            {
+              name: 'Unsweetened Iced Green Tea (Before 1:00 PM)',
+              portions: '0 liquid calories • Morning/lunchtime antioxidant boost',
+              tracy: 'Strictly before your 1:00 PM caffeine cutoff.',
+              steps: '1. Brew unsweetened green tea and pour over ice with a squeeze of lemon.',
+              recipeUrl: 'https://www.youtube.com/results?search_query=unsweetened+iced+green+tea+lemon',
+              groceries: [
+                { cat: 'Pantry/Grains', item: 'Green tea bags' }
+              ]
+            }
+          ]
+        }
+      ];
+
+      const ROADMAP_PHASES = [
+        {
+          id: 'p1',
+          title: 'Months 1–2: Lock In Progressive Overload & Protein',
+          summary: 'Master below-shoulder mechanics on Mon/Wed/Sat and anchor every meal with 1–2 palms of lean protein.',
+          milestones: [
+            { id: 'm1', text: 'Complete 3x/week 6+1 circuit for 4 consecutive weeks pain-free' },
+            { id: 'm2', text: 'Maintain zero liquid calories for 14+ straight days' },
+            { id: 'm3', text: 'Add +1–2 reps or +2.5–5 lbs on Goblet Squat & RDL' }
+          ]
+        },
+        {
+          id: 'p2',
+          title: 'Months 3–4: NEAT & Sunday ~2-Hr Pickleball Zone 2',
+          summary: 'Pair 3 lifting days with +2,000 to +3,000 daily steps and your ~2-hour Sunday pickleball aerobic session.',
+          milestones: [
+            { id: 'm4', text: 'Hit 8,000–10,000 daily steps consistently on non-lifting days' },
+            { id: 'm5', text: 'Make 10–15m post-dinner walks automatic 5+ nights/week' },
+            { id: 'm6', text: 'Use Sunday ~2-hour pickleball as your primary aerobic fat-burn anchor' }
+          ]
+        },
+        {
+          id: 'p3',
+          title: 'Months 5–6: Tighten Evening Habits, Fiber & Cortisol',
+          summary: 'Protect 7–8 hours of sleep, 1:00 PM caffeine cutoff, veggies-first fiber, and immediate post-dinner kitchen close.',
+          milestones: [
+            { id: 'm7', text: 'Close the kitchen right after dinner (brush teeth) 6+ nights/week' },
+            { id: 'm8', text: 'Keep consistent weekday & weekend wake times for cortisol control' },
+            { id: 'm9', text: 'Track steady downward trend on Morning Waist Check-Ins' }
+          ]
+        },
+        {
+          id: 'p4',
+          title: 'Ongoing: Deload Every 6–8 Weeks',
+          summary: 'Toggle Deload Mode (-30% volume/load) every 6–8 weeks so your left shoulder stays healthy for the long haul.',
+          milestones: [
+            { id: 'm10', text: 'Run a scheduled 1-week Deload every 6–8 weeks' },
+            { id: 'm11', text: 'Use Floor Press swap anytime left shoulder feels mildly tight' },
+            { id: 'm12', text: 'Maintain double-batch meal prep rotation effortlessly' }
+          ]
+        }
+      ];
+
+      /* ======================================================================
+         2. STATE MANAGEMENT (SAFE TRY/CATCH DEFAULT MERGING)
+         ====================================================================== */
+      const DEFAULT_STATE = {
+        theme: 'midnight',
+        soundEnabled: true,
+        volume: 80,
+        soundPack: 'arcade',
+        selectedDay: 'mon',
+        workoutFocus: 'mon',
+        shoulderMode: 'good', // 'good' | 'tight' | 'protect'
+        deloadMode: false,
+        tracySwap: false,
+        checkedHabits: {},
+        waist: { mon: '', sun: '' },
+        completedSets: {},
+        exerciseLogs: {},
+        mealIndices: { breakfast: 0, lunch: 0, dinner: 0, hydration: 0 },
+        lockedMeals: {},
+        checkedGroceries: {},
+        checkedMilestones: {}
+      };
+
+      const VALID_THEMES = new Set(['midnight', 'solar', 'emerald', 'daylight', 'court', 'sunset']);
+      const VALID_DAYS = new Set(DAYS_DATA.map(d => d.id));
+      const VALID_FOCUS = new Set(['mon', 'wed', 'sat']);
+      const VALID_SHOULDER = new Set(['good', 'tight', 'protect']);
+      const VALID_PACKS = new Set(Object.keys(PACK_PRESETS));
+
+      function escHtml(val) {
+        return String(val ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function isPlainObject(val) {
+        return !!val && typeof val === 'object' && !Array.isArray(val);
+      }
+
+      function cloneDefaults() {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      function sanitizeBoolMap(obj) {
+        const out = {};
+        if (!isPlainObject(obj)) return out;
+        Object.keys(obj).forEach(k => {
+          if (obj[k]) out[k] = true;
+        });
+        return out;
+      }
+
+      function sanitizeExerciseLogs(obj) {
+        const out = {};
+        if (!isPlainObject(obj)) return out;
+        Object.keys(obj).forEach(k => {
+          const entry = obj[k];
+          if (isPlainObject(entry)) {
+            out[k] = {
+              wt: entry.wt != null ? String(entry.wt) : '',
+              reps: entry.reps != null ? String(entry.reps) : ''
+            };
+          }
+        });
+        return out;
+      }
+
+      function sanitizeWaistVal(val) {
+        if (val === '' || val == null) return '';
+        const str = String(val).trim();
+        if (!str) return '';
+        const num = Number(str);
+        if (!Number.isFinite(num) || num < 0) return '';
+        return str;
+      }
+
+      function sanitizeState(parsed) {
+        const base = cloneDefaults();
+        if (!isPlainObject(parsed)) return base;
+
+        base.theme = VALID_THEMES.has(parsed.theme) ? parsed.theme : base.theme;
+        base.soundEnabled = typeof parsed.soundEnabled === 'boolean' ? parsed.soundEnabled : base.soundEnabled;
+        const volNum = Number(parsed.volume);
+        base.volume = Number.isFinite(volNum) ? Math.min(100, Math.max(10, Math.round(volNum))) : base.volume;
+        base.soundPack = VALID_PACKS.has(parsed.soundPack) ? parsed.soundPack : base.soundPack;
+        base.selectedDay = VALID_DAYS.has(parsed.selectedDay) ? parsed.selectedDay : base.selectedDay;
+        base.workoutFocus = VALID_FOCUS.has(parsed.workoutFocus) ? parsed.workoutFocus : base.workoutFocus;
+        base.shoulderMode = VALID_SHOULDER.has(parsed.shoulderMode) ? parsed.shoulderMode : base.shoulderMode;
+        base.deloadMode = typeof parsed.deloadMode === 'boolean' ? parsed.deloadMode : base.deloadMode;
+        base.tracySwap = typeof parsed.tracySwap === 'boolean' ? parsed.tracySwap : base.tracySwap;
+
+        if (isPlainObject(parsed.waist)) {
+          base.waist = {
+            mon: sanitizeWaistVal(parsed.waist.mon),
+            sun: sanitizeWaistVal(parsed.waist.sun)
+          };
+        }
+
+        const rawMeals = isPlainObject(parsed.mealIndices) ? parsed.mealIndices : {};
+        MEAL_SLOTS.forEach(slot => {
+          const n = Math.floor(Number(rawMeals[slot.slotId]));
+          if (Number.isFinite(n) && slot.options.length > 0) {
+            base.mealIndices[slot.slotId] = ((n % slot.options.length) + slot.options.length) % slot.options.length;
+          } else {
+            base.mealIndices[slot.slotId] = 0;
+          }
+        });
+
+        base.checkedHabits = sanitizeBoolMap(parsed.checkedHabits);
+        base.completedSets = sanitizeBoolMap(parsed.completedSets);
+        base.exerciseLogs = sanitizeExerciseLogs(parsed.exerciseLogs);
+        base.lockedMeals = sanitizeBoolMap(parsed.lockedMeals);
+        base.checkedGroceries = sanitizeBoolMap(parsed.checkedGroceries);
+        base.checkedMilestones = sanitizeBoolMap(parsed.checkedMilestones);
+
+        return base;
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return cloneDefaults();
+          return sanitizeState(JSON.parse(raw));
+        } catch (e) {
+          return cloneDefaults();
+        }
+      }
+
+      let state = loadState();
+      let toastTimer = null;
+      let lastStorageWarnAt = 0;
+      const openRecipeSlots = new Set();
+
+      function showToast(message, tone) {
+        const el = document.getElementById('app-live-toast');
+        if (!el) return;
+        el.textContent = message;
+        el.className = 'toast-region show' + (tone ? ` ${tone}` : '');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          el.classList.remove('show');
+        }, 3200);
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          const now = Date.now();
+          if (now - lastStorageWarnAt > 10000) {
+            lastStorageWarnAt = now;
+            showToast('⚠️ Storage full or blocked — changes may not persist.', 'warn');
+          }
+        }
+      }
+
+      /* ======================================================================
+         3. ROCK-SOLID SINGLETON WEB AUDIO ENGINE + PCM WAV FALLBACK
+         Handles iOS 'interrupted'/'suspended' states, tab switches, keep-alive
+         during active timers, and Safari audioSession playback routing.
+         ====================================================================== */
+      let audioCtx = null;
+      let unlockListenersAttached = false;
+      let keepAliveSrc = null;
+      let pooledFallbackAudio = null;
+      let fallbackPrimed = false;
+      let silentWavUri = null;
+
+      function setPlaybackAudioSession() {
+        try {
+          if (typeof navigator !== 'undefined' && navigator.audioSession && navigator.audioSession.type !== 'playback') {
+            navigator.audioSession.type = 'playback';
+          }
+        } catch (e) {}
+      }
+
+      function detachUnlockListeners() {
+        if (!unlockListenersAttached) return;
+        ['touchstart', 'pointerdown', 'click', 'keydown'].forEach(evt => {
+          document.removeEventListener(evt, handleUnlockGesture, true);
+        });
+        unlockListenersAttached = false;
+      }
+
+      function attachUnlockListeners() {
+        if (unlockListenersAttached) return;
+        ['touchstart', 'pointerdown', 'click', 'keydown'].forEach(evt => {
+          document.addEventListener(evt, handleUnlockGesture, { passive: true, capture: true });
+        });
+        unlockListenersAttached = true;
+      }
+
+      function handleUnlockGesture() {
+        if (!state.soundEnabled) return;
+        unlockAudio(false);
+      }
+
+      function updateAudioStatusUI() {
+        const muteBtn = document.getElementById('btn-mute-toggle');
+        const studioMuteBtn = document.getElementById('studio-mute-btn');
+        if (muteBtn) {
+          muteBtn.textContent = state.soundEnabled ? '🔊 On' : '🔇 Muted';
+          muteBtn.classList.toggle('active', state.soundEnabled);
+          muteBtn.setAttribute('aria-pressed', String(state.soundEnabled));
+        }
+        if (studioMuteBtn) {
+          studioMuteBtn.textContent = state.soundEnabled ? '🔊 Enabled' : '🔇 Muted';
+          studioMuteBtn.classList.toggle('active', state.soundEnabled);
+          studioMuteBtn.setAttribute('aria-pressed', String(state.soundEnabled));
+        }
+        const pill = document.getElementById('audio-status-pill');
+        if (!pill) return;
+        if (!state.soundEnabled) {
+          pill.textContent = 'Muted';
+          pill.className = 'audio-status-pill muted';
+        } else if (audioCtx && audioCtx.state === 'running') {
+          pill.textContent = 'Ready';
+          pill.className = 'audio-status-pill';
+        } else if (audioCtx && audioCtx.state === 'interrupted') {
+          pill.textContent = 'Paused — Tap to Resume';
+          pill.className = 'audio-status-pill warn';
+        } else {
+          pill.textContent = 'Tap to Unlock';
+          pill.className = 'audio-status-pill warn';
+        }
+      }
+
+      function stopAudioKeepAlive() {
+        if (!keepAliveSrc) return;
+        try { keepAliveSrc.stop(); } catch (e) {}
+        try { keepAliveSrc.disconnect(); } catch (e) {}
+        keepAliveSrc = null;
+      }
+
+      function startAudioKeepAlive() {
+        if (!state.soundEnabled || keepAliveSrc) return;
+        const ctx = ensureAudio();
+        if (!ctx) return;
+        try {
+          const buf = ctx.createBuffer(1, 22050, 22050);
+          const src = ctx.createBufferSource();
+          src.buffer = buf;
+          src.loop = true;
+          src.connect(ctx.destination);
+          src.start(0);
+          keepAliveSrc = src;
+        } catch (e) {
+          keepAliveSrc = null;
+        }
+      }
+
+      function bindAudioCtxState(ctx) {
+        if (!ctx || typeof ctx.addEventListener !== 'function') return;
+        ctx.addEventListener('statechange', () => {
+          if (ctx !== audioCtx) return;
+          if (ctx.state === 'running') {
+            detachUnlockListeners();
+          } else {
+            // Re-arm gesture unlock whenever iOS/browser suspends or interrupts audio
+            stopAudioKeepAlive();
+            attachUnlockListeners();
+          }
+          updateAudioStatusUI();
+        });
+      }
+
+      function createFreshAudioCtx() {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return null;
+        setPlaybackAudioSession();
+        const next = new Ctx();
+        bindAudioCtxState(next);
+        return next;
+      }
+
+      function primeFallbackAudio() {
+        if (fallbackPrimed) return;
+        fallbackPrimed = true;
+        try {
+          if (!silentWavUri) silentWavUri = makeWavFallback(0, 0.05);
+          if (!pooledFallbackAudio) {
+            pooledFallbackAudio = new Audio();
+            pooledFallbackAudio.preload = 'auto';
+            pooledFallbackAudio.playsInline = true;
+          }
+          pooledFallbackAudio.src = silentWavUri;
+          pooledFallbackAudio.volume = 0.01;
+          const p = pooledFallbackAudio.play();
+          if (p && typeof p.then === 'function') {
+            p.then(() => {
+              try { pooledFallbackAudio.pause(); pooledFallbackAudio.currentTime = 0; } catch (e) {}
+            }).catch(() => { fallbackPrimed = false; });
+          }
+        } catch (e) {
+          fallbackPrimed = false;
+        }
+      }
+
+      function unlockAudio(force) {
+        if (!state.soundEnabled && !force) {
+          updateAudioStatusUI();
+          return;
+        }
+        setPlaybackAudioSession();
+        const ctx = ensureAudio();
+        if (ctx) {
+          if (ctx.state !== 'running' && typeof ctx.resume === 'function') {
+            ctx.resume().then(() => {
+              if (audioCtx === ctx && ctx.state === 'running') {
+                detachUnlockListeners();
+                if (timerInterval && state.soundEnabled) startAudioKeepAlive();
+              } else {
+                attachUnlockListeners();
+              }
+              updateAudioStatusUI();
+            }).catch(() => {
+              attachUnlockListeners();
+              updateAudioStatusUI();
+            });
+          }
+          try {
+            const buf = ctx.createBuffer(1, 1, 22050);
+            const src = ctx.createBufferSource();
+            src.buffer = buf;
+            src.connect(ctx.destination);
+            src.onended = () => { try { src.disconnect(); } catch (e) {} };
+            src.start(0);
+          } catch (e) {}
+          if (ctx.state === 'running') {
+            detachUnlockListeners();
+            if (timerInterval && state.soundEnabled) startAudioKeepAlive();
+          } else {
+            attachUnlockListeners();
+          }
+        }
+        primeFallbackAudio();
+        updateAudioStatusUI();
+      }
+
+      function tryResumeAudioOnReturn() {
+        if (!state.soundEnabled || !audioCtx) return;
+        setPlaybackAudioSession();
+        if (audioCtx.state === 'closed') {
+          attachUnlockListeners();
+          updateAudioStatusUI();
+          return;
+        }
+        if (audioCtx.state !== 'running' && typeof audioCtx.resume === 'function') {
+          attachUnlockListeners();
+          audioCtx.resume().then(() => {
+            if (audioCtx && audioCtx.state === 'running') {
+              detachUnlockListeners();
+              if (timerInterval && state.soundEnabled) startAudioKeepAlive();
+            }
+            updateAudioStatusUI();
+          }).catch(() => {
+            updateAudioStatusUI();
+          });
+        } else if (timerInterval && state.soundEnabled) {
+          startAudioKeepAlive();
+        }
+        updateAudioStatusUI();
+      }
+
+      attachUnlockListeners();
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) tryResumeAudioOnReturn();
+      });
+      window.addEventListener('pageshow', tryResumeAudioOnReturn);
+      window.addEventListener('focus', tryResumeAudioOnReturn);
+
+      function makeWavFallback(freq, durSec) {
+        const sr = 8000;
+        const n = Math.max(1, Math.floor(sr * durSec));
+        const buf = new ArrayBuffer(44 + n);
+        const v = new DataView(buf);
+        const ws = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+        ws(0, 'RIFF');
+        v.setUint32(4, 36 + n, true);
+        ws(8, 'WAVE');
+        ws(12, 'fmt ');
+        v.setUint32(16, 16, true);
+        v.setUint16(20, 1, true);
+        v.setUint16(22, 1, true);
+        v.setUint32(24, sr, true);
+        v.setUint32(28, sr, true);
+        v.setUint16(32, 1, true);
+        v.setUint16(34, 8, true);
+        ws(36, 'data');
+        v.setUint32(40, n, true);
+        for (let i = 0; i < n; i++) {
+          const env = 1 - i / n;
+          const sample = freq > 0 ? Math.sin((2 * Math.PI * freq * i) / sr) * env * 0.45 : 0;
+          v.setUint8(44 + i, Math.floor((sample + 1) * 127.5));
+        }
+        let bin = '';
+        const bytes = new Uint8Array(buf);
+        for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        return 'data:audio/wav;base64,' + btoa(bin);
+      }
+
+      const WAV_FALLBACK_URI = makeWavFallback(680, 0.11);
+
+      function playWavFallback() {
+        try {
+          if (!pooledFallbackAudio) {
+            pooledFallbackAudio = new Audio();
+            pooledFallbackAudio.preload = 'auto';
+            pooledFallbackAudio.playsInline = true;
+          }
+          if (pooledFallbackAudio.src !== WAV_FALLBACK_URI) {
+            pooledFallbackAudio.src = WAV_FALLBACK_URI;
+          }
+          pooledFallbackAudio.currentTime = 0;
+          pooledFallbackAudio.volume = Math.max(0.05, Math.min(1, (state.volume || 80) / 100));
+          const p = pooledFallbackAudio.play();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        } catch (e) {}
+      }
+
+      function ensureAudio() {
+        try {
+          setPlaybackAudioSession();
+          if (!audioCtx || audioCtx.state === 'closed') {
+            stopAudioKeepAlive();
+            audioCtx = createFreshAudioCtx();
+          }
+          if (audioCtx && audioCtx.state !== 'running' && typeof audioCtx.resume === 'function') {
+            audioCtx.resume().catch(() => {});
+          }
+          return audioCtx;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function scheduleNotes(ctx, notes, vol) {
+        const t0 = ctx.currentTime + 0.01;
+        notes.forEach(n => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = n.t;
+          osc.frequency.setValueAtTime(n.f, t0 + n.w);
+          gain.gain.setValueAtTime(0.0001, t0 + n.w);
+          gain.gain.linearRampToValueAtTime(vol, t0 + n.w + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, t0 + n.w + n.d);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.onended = () => {
+            try { osc.disconnect(); gain.disconnect(); } catch (e) {}
+          };
+          osc.start(t0 + n.w);
+          osc.stop(t0 + n.w + n.d + 0.02);
+        });
+      }
+
+      function playSFX(eventKey) {
+        if (!state.soundEnabled) return;
+        const pack = PACK_PRESETS[state.soundPack] || PACK_PRESETS.arcade;
+        const recipeKey = pack[eventKey] || 'chime';
+        const notes = SOUND_RECIPES[recipeKey] || SOUND_RECIPES.chime;
+        const vol = Math.max(0.01, ((state.volume || 80) / 100) * 0.22);
+
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) {
+            playWavFallback();
+            updateAudioStatusUI();
+            return;
+          }
+          if (ctx.state === 'running') {
+            scheduleNotes(ctx, notes, vol);
+            updateAudioStatusUI();
+            return;
+          }
+          // Wait briefly for suspended/interrupted context to resume before falling back
+          attachUnlockListeners();
+          let settled = false;
+          const fallbackTimer = setTimeout(() => {
+            if (!settled) {
+              settled = true;
+              playWavFallback();
+              updateAudioStatusUI();
+            }
+          }, 140);
+          if (typeof ctx.resume === 'function') {
+            ctx.resume().then(() => {
+              if (settled) return;
+              settled = true;
+              clearTimeout(fallbackTimer);
+              if (audioCtx === ctx && ctx.state === 'running') {
+                detachUnlockListeners();
+                scheduleNotes(ctx, notes, vol);
+              } else {
+                playWavFallback();
+              }
+              updateAudioStatusUI();
+            }).catch(() => {
+              if (settled) return;
+              settled = true;
+              clearTimeout(fallbackTimer);
+              playWavFallback();
+              updateAudioStatusUI();
+            });
+          }
+        } catch (e) {
+          playWavFallback();
+        }
+      }
+
+      /* ======================================================================
+         4. CONFETTI
+         ====================================================================== */
+      let confettiRafId = null;
+
+      function sizeConfettiCanvas(canvas) {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        const ctx = canvas.getContext('2d');
+        if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        return { w, h, ctx };
+      }
+
+      window.addEventListener('resize', () => {
+        const canvas = document.getElementById('confetti-canvas');
+        if (canvas && confettiRafId !== null) {
+          sizeConfettiCanvas(canvas);
+        }
+      });
+
+      function launchConfetti() {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          return;
+        }
+        const canvas = document.getElementById('confetti-canvas');
+        if (!canvas) return;
+        if (confettiRafId !== null) {
+          cancelAnimationFrame(confettiRafId);
+          confettiRafId = null;
+        }
+        const { w, h, ctx } = sizeConfettiCanvas(canvas);
+        if (!ctx) return;
+
+        const colors = ['#38bdf8', '#22c55e', '#f59e0b', '#f43f5e', '#bef264', '#a855f7'];
+        const pieces = Array.from({ length: 80 }, () => ({
+          x: Math.random() * w,
+          y: -20 - Math.random() * 100,
+          w: 7 + Math.random() * 5,
+          h: 9 + Math.random() * 7,
+          vy: 3 + Math.random() * 4,
+          vx: -2 + Math.random() * 4,
+          rot: Math.random() * 360,
+          vrot: -6 + Math.random() * 12,
+          color: colors[Math.floor(Math.random() * colors.length)]
+        }));
+
+        let frame = 0;
+        function tick() {
+          const cw = window.innerWidth;
+          const ch = window.innerHeight;
+          ctx.clearRect(0, 0, cw, ch);
+          pieces.forEach(p => {
+            p.x += p.vx;
+            p.y += p.vy;
+            p.rot += p.vrot;
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate((p.rot * Math.PI) / 180);
+            ctx.fillStyle = p.color;
+            ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+            ctx.restore();
+          });
+          frame++;
+          if (frame < 120) {
+            confettiRafId = requestAnimationFrame(tick);
+          } else {
+            ctx.clearRect(0, 0, cw, ch);
+            confettiRafId = null;
+          }
+        }
+        confettiRafId = requestAnimationFrame(tick);
+      }
+
+      /* ======================================================================
+         5. RENDER FUNCTIONS
+         ====================================================================== */
+      function applyTheme(themeName) {
+        state.theme = VALID_THEMES.has(themeName) ? themeName : 'midnight';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        document.querySelectorAll('#theme-options .theme-option').forEach(btn => {
+          const selected = btn.getAttribute('data-theme-val') === state.theme;
+          btn.classList.toggle('selected', selected);
+          btn.setAttribute('aria-pressed', String(selected));
+        });
+        const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg-app').trim();
+        const meta = document.getElementById('meta-theme-color');
+        if (meta && bg) meta.setAttribute('content', bg);
+      }
+
+      function switchTab(tabId) {
+        document.querySelectorAll('.tab-panel').forEach(p => {
+          p.classList.toggle('active', p.id === tabId);
+        });
+        document.querySelectorAll('.nav-tab').forEach(t => {
+          const active = t.getAttribute('data-tab') === tabId;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', String(active));
+        });
+      }
+
+      function updateWaistDisplays() {
+        const monVal = state.waist.mon || '';
+        const sunVal = state.waist.sun || '';
+        const m = parseFloat(monVal);
+        const s = parseFloat(sunVal);
+
+        const monIn = document.getElementById('waist-mon-input');
+        const sunIn = document.getElementById('waist-sun-input');
+        if (monIn && document.activeElement !== monIn) monIn.value = monVal;
+        if (sunIn && document.activeElement !== sunIn) sunIn.value = sunVal;
+
+        const deltaBadge = document.getElementById('waist-delta-badge');
+        const roadBadge = document.getElementById('roadmap-waist-badge');
+        const sumMon = document.getElementById('summary-waist-mon');
+        const sumSun = document.getElementById('summary-waist-sun');
+        const sumDiff = document.getElementById('summary-waist-diff');
+
+        if (sumMon) sumMon.textContent = monVal ? `${monVal}"` : '—';
+        if (sumSun) sumSun.textContent = sunVal ? `${sunVal}"` : '—';
+
+        if (!isNaN(m) && !isNaN(s)) {
+          const rawDiff = s - m;
+          const rounded = Math.abs(rawDiff) < 0.05 ? 0 : Number(rawDiff.toFixed(1));
+          const isGood = rounded <= 0;
+          const label = rounded === 0 ? '0.0"' : (rounded < 0 ? `${rounded.toFixed(1)}"` : `+${rounded.toFixed(1)}"`);
+          if (deltaBadge) {
+            deltaBadge.textContent = `${label} change`;
+            deltaBadge.className = isGood ? 'status-badge safe' : 'status-badge accent';
+          }
+          if (roadBadge) {
+            roadBadge.textContent = `${label} change`;
+            roadBadge.className = isGood ? 'status-badge safe' : 'status-badge accent';
+          }
+          if (sumDiff) {
+            sumDiff.textContent = label;
+            sumDiff.style.color = isGood ? 'var(--success)' : 'var(--accent)';
+          }
+        } else {
+          if (deltaBadge) { deltaBadge.textContent = 'Log Mon & Sun'; deltaBadge.className = 'status-badge'; }
+          if (roadBadge) { roadBadge.textContent = 'Log on Mon/Sun'; roadBadge.className = 'status-badge'; }
+          if (sumDiff) { sumDiff.textContent = '—'; sumDiff.style.color = 'var(--text-primary)'; }
+        }
+      }
+
+      function renderWeekTab() {
+        const strip = document.getElementById('day-strip');
+        if (strip) {
+          strip.innerHTML = DAYS_DATA.map(day => {
+            const total = day.habits.length;
+            const done = day.habits.filter(h => state.checkedHabits[h.id]).length;
+            const isSel = state.selectedDay === day.id;
+            const sel = isSel ? 'selected' : '';
+            const comp = done === total ? 'completed' : '';
+            const tagHtml = day.tag === 'Pickleball'
+              ? `<span class="day-tag-full">${escHtml(day.tag)}</span><span class="day-tag-short" aria-hidden="true">Court</span>`
+              : escHtml(day.tag);
+            return `
+              <button class="day-pill ${sel} ${comp}" data-action="select-day" data-day="${escHtml(day.id)}" aria-pressed="${isSel}" aria-label="${escHtml(day.short)}, ${escHtml(day.tag)}, ${done} of ${total} done">
+                <span class="day-name">${escHtml(day.short)}</span>
+                <span class="day-tag">${tagHtml}</span>
+                <span class="day-count">${done}/${total}</span>
+              </button>`;
+          }).join('');
+        }
+
+        const day = DAYS_DATA.find(d => d.id === state.selectedDay) || DAYS_DATA[0];
+        const headingEl = document.getElementById('selected-day-heading');
+        const subEl = document.getElementById('selected-day-sub');
+        if (headingEl) headingEl.textContent = day.heading;
+        if (subEl) subEl.textContent = day.sub;
+
+        const total = day.habits.length;
+        const done = day.habits.filter(h => state.checkedHabits[h.id]).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+
+        const wrap = document.getElementById('day-progress-wrap');
+        const bar = document.getElementById('day-progress-bar');
+        const txt = document.getElementById('day-progress-text');
+        const pctEl = document.getElementById('day-progress-pct');
+        if (wrap) wrap.setAttribute('aria-valuenow', String(pct));
+        if (bar) bar.style.width = `${pct}%`;
+        if (txt) txt.textContent = `${done} of ${total} completed`;
+        if (pctEl) pctEl.textContent = `${pct}%`;
+
+        // Show inline Morning Waist Logger on Mon & Sun
+        const waistCard = document.getElementById('inline-waist-card');
+        if (waistCard) {
+          waistCard.style.display = (day.id === 'mon' || day.id === 'sun') ? 'block' : 'none';
+        }
+        updateWaistDisplays();
+
+        const list = document.getElementById('day-habits-list');
+        if (list) {
+          list.innerHTML = day.habits.map(h => {
+            const checked = !!state.checkedHabits[h.id];
+            const jumpBtn = h.jumpTab
+              ? `<div style="margin-top:8px;"><button class="btn-secondary" data-action="switch-tab" data-tab="${escHtml(h.jumpTab)}">${h.jumpTab === 'tab-circuit' ? '🏋️ Open 6+1 Circuit' : '🥗 Open Meal Cycler'}</button></div>`
+              : '';
+            return `
+              <div class="habit-item ${checked ? 'checked' : ''}">
+                <button class="habit-checkbox" role="checkbox" aria-checked="${checked}" data-action="toggle-habit" data-habit-id="${escHtml(h.id)}" aria-label="${escHtml(h.title)}">${checked ? '✓' : ''}</button>
+                <div style="flex:1; min-width:0;">
+                  <h3 class="habit-title">${escHtml(h.title)}</h3>
+                  <p class="habit-sub">${escHtml(h.sub)}</p>
+                  ${jumpBtn}
+                </div>
+              </div>`;
+          }).join('');
+        }
+      }
+
+      function renderCircuitTab() {
+        const goodBtn = document.getElementById('shoulder-good-btn');
+        const tightBtn = document.getElementById('shoulder-tight-btn');
+        const protectBtn = document.getElementById('shoulder-protect-btn');
+        const shoulderBanner = document.getElementById('shoulder-alert-banner');
+        const deloadBtn = document.getElementById('deload-toggle-btn');
+        const deloadBanner = document.getElementById('deload-alert-banner');
+
+        if (goodBtn) {
+          const a = state.shoulderMode === 'good';
+          goodBtn.classList.toggle('active-state', a);
+          goodBtn.setAttribute('aria-pressed', String(a));
+        }
+        if (tightBtn) {
+          const a = state.shoulderMode === 'tight';
+          tightBtn.classList.toggle('active-state', a);
+          tightBtn.setAttribute('aria-pressed', String(a));
+        }
+        if (protectBtn) {
+          const a = state.shoulderMode === 'protect';
+          protectBtn.classList.toggle('active-state', a);
+          protectBtn.setAttribute('aria-pressed', String(a));
+        }
+
+        if (shoulderBanner) {
+          if (state.shoulderMode === 'tight') {
+            shoulderBanner.style.display = 'block';
+            shoulderBanner.innerHTML = '<strong>Mild Tightness Active:</strong> Exercise 1A automatically swapped to <strong>Dumbbell Floor Press</strong> so elbows stop safely at the floor. Keep lateral raises light and strictly below 90°.';
+          } else if (state.shoulderMode === 'protect') {
+            shoulderBanner.style.display = 'block';
+            shoulderBanner.innerHTML = '<strong>🛡️ Protect Mode Active:</strong> Exercise 1A automatically swapped to <strong>Dumbbell Floor Press</strong>. Add 3–5 extra minutes of below-shoulder arm circles &amp; band pull-aparts before pressing, drop upper-body load by 15–20%, and stop immediately if you feel any pinch.';
+          } else {
+            shoulderBanner.style.display = 'none';
+          }
+        }
+
+        if (deloadBtn) {
+          deloadBtn.textContent = state.deloadMode ? 'ON (-30%)' : 'OFF';
+          deloadBtn.classList.toggle('active', state.deloadMode);
+          deloadBtn.setAttribute('aria-pressed', String(state.deloadMode));
+        }
+        if (deloadBanner) {
+          deloadBanner.style.display = state.deloadMode ? 'block' : 'none';
+        }
+
+        document.querySelectorAll('#workout-focus-pills .focus-pill').forEach(p => {
+          const active = p.getAttribute('data-focus') === state.workoutFocus;
+          p.classList.toggle('active', active);
+          p.setAttribute('aria-pressed', String(active));
+        });
+        const focusBanner = document.getElementById('workout-focus-banner');
+        if (focusBanner) focusBanner.innerHTML = FOCUS_BANNERS[state.workoutFocus] || FOCUS_BANNERS.mon;
+
+        const container = document.getElementById('workout-circuit-container');
+        if (!container) return;
+
+        const useSwap = state.shoulderMode === 'tight' || state.shoulderMode === 'protect';
+        container.innerHTML = WORKOUT_SUPERSETS.map(group => {
+          const cardsHtml = group.exercises.map(raw => {
+            const ex = (useSwap && raw.tightSwap) ? { ...raw, ...raw.tightSwap } : raw;
+            const numSets = state.deloadMode ? Math.max(1, Math.round(raw.defaultSets * 0.7)) : raw.defaultSets;
+            let setBtns = '';
+            for (let s = 1; s <= numSets; s++) {
+              const key = `${state.workoutFocus}_${ex.id}_s${s}`;
+              const done = !!state.completedSets[key];
+              setBtns += `<button class="set-btn ${done ? 'done' : ''}" data-action="toggle-set" data-set-key="${escHtml(key)}" aria-pressed="${done}" aria-label="${escHtml(ex.name)} Set ${s}">${done ? '✓ ' : ''}Set ${s}</button>`;
+            }
+            const log = state.exerciseLogs[ex.id] || { wt: '', reps: '' };
+            return `
+              <div class="exercise-card">
+                <div class="ex-top">
+                  <div>
+                    <h3 class="ex-name">${escHtml(ex.name)}</h3>
+                    <p class="ex-meta">${escHtml(ex.setsReps)}${state.deloadMode ? ` (Deload: ${numSets} sets)` : ''}</p>
+                  </div>
+                  <a href="${escHtml(ex.url)}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="white-space:nowrap; font-size:0.75rem;">
+                    ▶ Watch Form (${escHtml(ex.timeLabel)}) ↗
+                  </a>
+                </div>
+                <div class="safety-tag">${escHtml(ex.safety)}</div>
+                <p style="font-size:0.78rem; color:var(--text-secondary); margin:0 0 10px 0;">${escHtml(ex.cues)}</p>
+                <div class="set-row">
+                  <div style="display:flex; gap:6px; flex-wrap:wrap;">${setBtns}</div>
+                  <div style="display:flex; gap:6px;">
+                    <input type="text" inputmode="decimal" class="mini-input" data-ex-log-id="${escHtml(ex.id)}" data-log-field="wt" placeholder="Wt" aria-label="${escHtml(ex.name)} weight in pounds" value="${escHtml(log.wt || '')}" style="width:84px;" />
+                    <input type="text" inputmode="numeric" class="mini-input" data-ex-log-id="${escHtml(ex.id)}" data-log-field="reps" placeholder="Reps" aria-label="${escHtml(ex.name)} reps" value="${escHtml(log.reps || '')}" style="width:72px;" />
+                  </div>
+                </div>
+              </div>`;
+          }).join('');
+
+          return `
+            <div class="superset-group">
+              <div class="superset-label">${escHtml(group.group)}</div>
+              ${cardsHtml}
+            </div>`;
+        }).join('');
+      }
+
+      function renderMealsTab() {
+        const tracyBtn = document.getElementById('tracy-toggle-btn');
+        if (tracyBtn) {
+          tracyBtn.textContent = state.tracySwap ? 'ON 🌱' : 'OFF';
+          tracyBtn.classList.toggle('active', state.tracySwap);
+          tracyBtn.setAttribute('aria-pressed', String(state.tracySwap));
+        }
+
+        const container = document.getElementById('meal-slots-container');
+        if (!container) return;
+
+        container.innerHTML = MEAL_SLOTS.map(slot => {
+          const idx = (state.mealIndices[slot.slotId] || 0) % slot.options.length;
+          const meal = slot.options[idx];
+          const locked = !!state.lockedMeals[slot.slotId];
+          const isOpen = openRecipeSlots.has(slot.slotId);
+          const title = (state.tracySwap && meal.tracyName) ? meal.tracyName : meal.name;
+          const tracyHtml = state.tracySwap
+            ? `<div class="tracy-swap-note">🌱 <strong>Tracy Swap:</strong> ${escHtml(meal.tracy)}</div>`
+            : '';
+
+          return `
+            <div class="meal-card ${locked ? 'locked' : ''}">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px;">
+                <span style="font-size:0.71rem; font-weight:800; color:var(--accent); text-transform:uppercase;">${escHtml(slot.slotTitle)} (${idx + 1}/${slot.options.length})</span>
+                <div style="display:flex; gap:6px;">
+                  <button class="btn-secondary ${locked ? 'active-state' : ''}" data-action="lock-meal" data-slot="${escHtml(slot.slotId)}" aria-pressed="${locked}">${locked ? '🔒 Locked' : '🔓 Lock'}</button>
+                  <button class="btn-secondary" data-action="next-meal" data-slot="${escHtml(slot.slotId)}">Next Option ↻</button>
+                </div>
+              </div>
+              <h3 style="font-size:0.96rem; font-weight:800; margin:4px 0;">${escHtml(title)}</h3>
+              <p style="font-size:0.78rem; color:var(--text-secondary); margin:0 0 8px 0;">${escHtml(meal.portions)}</p>
+              ${tracyHtml}
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn-secondary" data-action="toggle-recipe" data-slot="${escHtml(slot.slotId)}" aria-expanded="${isOpen}" aria-controls="recipe-${escHtml(slot.slotId)}">📖 2–5 Min Prep</button>
+                <a href="${escHtml(meal.recipeUrl)}" target="_blank" rel="noopener noreferrer" class="btn-secondary">🔗 Quick Recipe ↗</a>
+              </div>
+              <div class="recipe-drawer ${isOpen ? 'open' : ''}" id="recipe-${escHtml(slot.slotId)}"><strong>Quick Prep:</strong> ${escHtml(meal.steps)}</div>
+            </div>`;
+        }).join('');
+      }
+
+      function getCategorizedGroceries() {
+        const cats = { 'Produce': [], 'Protein': [], 'Pantry/Grains': [] };
+        MEAL_SLOTS.forEach(slot => {
+          const idx = (state.mealIndices[slot.slotId] || 0) % slot.options.length;
+          (slot.options[idx].groceries || []).forEach(g => {
+            if (!cats[g.cat]) cats[g.cat] = [];
+            if (!cats[g.cat].includes(g.item)) cats[g.cat].push(g.item);
+          });
+        });
+        return cats;
+      }
+
+      function renderGroceryList() {
+        const listEl = document.getElementById('grocery-items-list');
+        if (!listEl) return;
+        const cats = getCategorizedGroceries();
+
+        listEl.innerHTML = Object.keys(cats).map(cat => {
+          if (!cats[cat].length) return '';
+          const rows = cats[cat].map(item => {
+            const checked = !!state.checkedGroceries[item];
+            return `
+              <div style="display:flex; align-items:center; gap:12px; padding:8px 0; border-bottom:1px solid var(--border-color); font-size:0.84rem;">
+                <button class="habit-checkbox compact" role="checkbox" aria-checked="${checked}" aria-label="${escHtml(item)}" data-action="toggle-grocery" data-item="${escHtml(item)}">${checked ? '✓' : ''}</button>
+                <span style="${checked ? 'text-decoration:line-through; opacity:0.6;' : ''}">${escHtml(item)}</span>
+              </div>`;
+          }).join('');
+          return `<div class="grocery-cat-title">${escHtml(cat)}</div>${rows}`;
+        }).join('');
+      }
+
+      function renderRoadmapTab() {
+        updateWaistDisplays();
+        const container = document.getElementById('roadmap-phases-container');
+        if (!container) return;
+        let total = 0;
+        let done = 0;
+
+        container.innerHTML = ROADMAP_PHASES.map(phase => {
+          const rows = phase.milestones.map(m => {
+            total++;
+            const isDone = !!state.checkedMilestones[m.id];
+            if (isDone) done++;
+            return `
+              <div class="milestone-row ${isDone ? 'done' : ''}">
+                <button class="habit-checkbox compact" role="checkbox" aria-checked="${isDone}" aria-label="${escHtml(m.text)}" data-action="toggle-milestone" data-milestone-id="${escHtml(m.id)}">${isDone ? '✓' : ''}</button>
+                <span>${escHtml(m.text)}</span>
+              </div>`;
+          }).join('');
+
+          return `
+            <div class="roadmap-phase">
+              <h3 style="margin:0 0 4px 0; font-size:0.95rem; font-weight:800;">${escHtml(phase.title)}</h3>
+              <p style="margin:0 0 10px 0; font-size:0.79rem; color:var(--text-secondary);">${escHtml(phase.summary)}</p>
+              ${rows}
+            </div>`;
+        }).join('');
+
+        const badge = document.getElementById('roadmap-progress-badge');
+        if (badge) badge.textContent = `${done} / ${total}`;
+      }
+
+      function renderSoundStudio() {
+        const slider = document.getElementById('volume-slider');
+        const label = document.getElementById('volume-pct-label');
+        if (slider) slider.value = state.volume;
+        if (label) label.textContent = `${state.volume}%`;
+
+        document.querySelectorAll('#sound-pack-options .theme-option').forEach(btn => {
+          const selected = btn.getAttribute('data-pack') === state.soundPack;
+          btn.classList.toggle('selected', selected);
+          btn.setAttribute('aria-pressed', String(selected));
+        });
+        updateAudioStatusUI();
+      }
+
+      /* ======================================================================
+         6. REST TIMER (WALL-CLOCK DATE.NOW(), 45s / 60s / 90s / 120s)
+         ====================================================================== */
+      let timerTotal = 60;
+      let timerRem = 60;
+      let timerEndAt = null;
+      let timerInterval = null;
+      let lastDisplayedSec = 60;
+      let timerDoneTimeout = null;
+
+      function updateTimerPresetUI() {
+        document.querySelectorAll('.timer-preset-btn').forEach(btn => {
+          const active = Number(btn.getAttribute('data-sec')) === timerTotal;
+          btn.classList.toggle('active-state', active);
+          btn.setAttribute('aria-pressed', String(active));
+        });
+      }
+
+      function clearTimerDoneFlash() {
+        if (timerDoneTimeout) {
+          clearTimeout(timerDoneTimeout);
+          timerDoneTimeout = null;
+        }
+        const card = document.getElementById('timer-card');
+        if (card) card.classList.remove('timer-done');
+      }
+
+      function triggerTimerDoneFlash() {
+        const card = document.getElementById('timer-card');
+        if (card) {
+          card.classList.remove('timer-done');
+          void card.offsetWidth;
+          card.classList.add('timer-done');
+        }
+        if (timerDoneTimeout) clearTimeout(timerDoneTimeout);
+        timerDoneTimeout = setTimeout(() => {
+          const c = document.getElementById('timer-card');
+          if (c) c.classList.remove('timer-done');
+          timerDoneTimeout = null;
+        }, 6000);
+        try {
+          if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+            navigator.vibrate([150, 80, 150]);
+          }
+        } catch (e) {}
+        showToast('⏱ Rest complete — ready for your next set!');
+      }
+
+      function updateTimerUI() {
+        const disp = document.getElementById('timer-display');
+        const bar = document.getElementById('timer-bar-fill');
+        const clamped = Math.max(0, Math.ceil(timerRem));
+        const m = String(Math.floor(clamped / 60)).padStart(2, '0');
+        const s = String(clamped % 60).padStart(2, '0');
+        if (disp) disp.textContent = `${m}:${s}`;
+        if (bar) bar.style.width = `${timerTotal > 0 ? Math.min(100, (clamped / timerTotal) * 100) : 0}%`;
+        updateTimerPresetUI();
+        lastDisplayedSec = clamped;
+      }
+
+      function stopTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+        timerEndAt = null;
+        stopAudioKeepAlive();
+        const btn = document.getElementById('timer-start-btn');
+        if (btn) {
+          btn.textContent = '▶ Start';
+          btn.setAttribute('aria-pressed', 'false');
+        }
+      }
+
+      function syncRunningTimer() {
+        if (!timerEndAt) return;
+        const prev = lastDisplayedSec;
+        const next = Math.max(0, Math.ceil((timerEndAt - Date.now()) / 1000));
+        timerRem = next;
+        if (next === prev) return;
+        updateTimerUI();
+        if (next > 0 && next <= 3 && next < prev) {
+          playSFX('beep');
+        } else if (next <= 0) {
+          stopTimer();
+          playSFX('celebration');
+          triggerTimerDoneFlash();
+        }
+      }
+
+      function toggleTimer() {
+        if (state.soundEnabled) unlockAudio();
+        clearTimerDoneFlash();
+        if (timerInterval) {
+          syncRunningTimer();
+          stopTimer();
+          playSFX('shuffle');
+          return;
+        }
+        if (timerRem <= 0) timerRem = timerTotal;
+        timerEndAt = Date.now() + timerRem * 1000;
+        lastDisplayedSec = timerRem;
+        updateTimerUI();
+        const btn = document.getElementById('timer-start-btn');
+        if (btn) {
+          btn.textContent = '⏸ Pause';
+          btn.setAttribute('aria-pressed', 'true');
+        }
+        playSFX('shuffle');
+        if (state.soundEnabled) startAudioKeepAlive();
+        timerInterval = setInterval(syncRunningTimer, 250);
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && timerInterval) {
+          syncRunningTimer();
+        }
+      });
+
+      /* ======================================================================
+         7. MODALS, FOCUS MANAGEMENT & CLEAN EVENT DELEGATION
+         ====================================================================== */
+      let resetArmed = false;
+      let resetDisarmTimer = null;
+      let resetWeekArmed = false;
+      let resetWeekDisarmTimer = null;
+      let copyResetTimer = null;
+      let lastFocusedEl = null;
+      let modalBackdropMouseDownTarget = null;
+
+      function openModal(modalId) {
+        const m = document.getElementById(modalId);
+        if (!m) return;
+        if (!document.querySelector('.modal-backdrop.open')) {
+          lastFocusedEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+        }
+        m.classList.add('open');
+        const focusTarget = m.querySelector('.close-btn, button, [href], input');
+        if (focusTarget && typeof focusTarget.focus === 'function') {
+          setTimeout(() => focusTarget.focus(), 0);
+        }
+      }
+
+      function closeModal(modalId) {
+        const m = document.getElementById(modalId);
+        if (m) m.classList.remove('open');
+        if (!document.querySelector('.modal-backdrop.open') && lastFocusedEl) {
+          try { lastFocusedEl.focus(); } catch (e) {}
+          lastFocusedEl = null;
+        }
+      }
+
+      function closeAllModals() {
+        document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
+        if (lastFocusedEl) {
+          try { lastFocusedEl.focus(); } catch (e) {}
+          lastFocusedEl = null;
+        }
+      }
+
+      function setResetButtonIdle() {
+        resetArmed = false;
+        if (resetDisarmTimer) {
+          clearTimeout(resetDisarmTimer);
+          resetDisarmTimer = null;
+        }
+        const resetBtn = document.getElementById('reset-app-data-btn');
+        if (resetBtn) resetBtn.textContent = '🗑️ Reset App Data';
+      }
+
+      function setResetWeekButtonIdle() {
+        resetWeekArmed = false;
+        if (resetWeekDisarmTimer) {
+          clearTimeout(resetWeekDisarmTimer);
+          resetWeekDisarmTimer = null;
+        }
+        const btn = document.getElementById('reset-week-btn');
+        if (btn) btn.textContent = '↺ Reset Week (Keep Waist, Meals & Roadmap)';
+      }
+
+      document.addEventListener('mousedown', function (e) {
+        modalBackdropMouseDownTarget = e.target;
+      });
+
+      document.addEventListener('click', function (e) {
+        if (e.target.classList && e.target.classList.contains('modal-backdrop')) {
+          if (modalBackdropMouseDownTarget === e.target) {
+            closeModal(e.target.id);
+          }
+          modalBackdropMouseDownTarget = null;
+          return;
+        }
+        modalBackdropMouseDownTarget = null;
+
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+
+        switch (action) {
+          case 'switch-tab':
+            playSFX('shuffle');
+            switchTab(btn.getAttribute('data-tab'));
+            break;
+
+          case 'toggle-mute':
+            state.soundEnabled = !state.soundEnabled;
+            saveState();
+            if (state.soundEnabled) {
+              unlockAudio(true);
+              if (timerInterval) startAudioKeepAlive();
+              playSFX('check');
+            } else {
+              stopAudioKeepAlive();
+            }
+            updateAudioStatusUI();
+            break;
+
+          case 'open-modal': {
+            const modalId = btn.getAttribute('data-modal');
+            if (modalId === 'sound-modal') renderSoundStudio();
+            openModal(modalId);
+            playSFX('shuffle');
+            break;
+          }
+
+          case 'close-modal':
+            closeModal(btn.getAttribute('data-modal'));
+            break;
+
+          case 'set-theme':
+            applyTheme(btn.getAttribute('data-theme-val'));
+            saveState();
+            playSFX('check');
+            break;
+
+          case 'set-pack': {
+            const pack = btn.getAttribute('data-pack');
+            if (PACK_PRESETS[pack]) {
+              state.soundPack = pack;
+              saveState();
+              renderSoundStudio();
+              playSFX('check');
+            }
+            break;
+          }
+
+          case 'test-event-sound':
+            playSFX(btn.getAttribute('data-event'));
+            break;
+
+          case 'reset-test-audio': {
+            // Recreate AudioContext synchronously inside the click gesture so iOS Safari unlocks it
+            const oldCtx = audioCtx;
+            stopAudioKeepAlive();
+            audioCtx = null;
+            fallbackPrimed = false;
+            try {
+              audioCtx = createFreshAudioCtx();
+            } catch (err) {
+              audioCtx = null;
+            }
+            if (oldCtx && typeof oldCtx.close === 'function' && oldCtx.state !== 'closed') {
+              oldCtx.close().catch(() => {});
+            }
+            attachUnlockListeners();
+            unlockAudio(true);
+            if (state.soundEnabled) playSFX('celebration');
+            updateAudioStatusUI();
+            showToast('🔊 Audio engine reset.');
+            break;
+          }
+
+          case 'export-json': {
+            try {
+              const payload = JSON.stringify(state, null, 2);
+              const blob = new Blob([payload], { type: 'application/json' });
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement('a');
+              const stamp = new Date().toISOString().slice(0, 10);
+              a.href = url;
+              a.download = `ironstride-backup-${stamp}.json`;
+              document.body.appendChild(a);
+              a.click();
+              document.body.removeChild(a);
+              setTimeout(() => URL.revokeObjectURL(url), 1000);
+              playSFX('check');
+              showToast('📤 Backup JSON exported.');
+            } catch (err) {
+              showToast('⚠️ Could not export backup file.', 'error');
+            }
+            break;
+          }
+
+          case 'import-json': {
+            const inp = document.getElementById('import-json-input');
+            if (inp) {
+              inp.value = '';
+              inp.click();
+            }
+            break;
+          }
+
+          case 'reset-week': {
+            const wkBtn = document.getElementById('reset-week-btn');
+            if (!resetWeekArmed) {
+              resetWeekArmed = true;
+              if (wkBtn) wkBtn.textContent = '⚠️ Tap Again to Reset Week Checks';
+              if (resetWeekDisarmTimer) clearTimeout(resetWeekDisarmTimer);
+              resetWeekDisarmTimer = setTimeout(setResetWeekButtonIdle, 3500);
+            } else {
+              state.checkedHabits = {};
+              state.completedSets = {};
+              setResetWeekButtonIdle();
+              saveState();
+              renderAll();
+              playSFX('shuffle');
+              showToast('↺ Weekly habits and sets reset.');
+            }
+            break;
+          }
+
+          case 'reset-app-data': {
+            const resetBtn = document.getElementById('reset-app-data-btn');
+            if (!resetArmed) {
+              resetArmed = true;
+              if (resetBtn) resetBtn.textContent = '⚠️ Tap Again to Confirm Reset';
+              if (resetDisarmTimer) clearTimeout(resetDisarmTimer);
+              resetDisarmTimer = setTimeout(setResetButtonIdle, 3500);
+            } else {
+              stopTimer();
+              clearTimerDoneFlash();
+              timerTotal = 60;
+              timerRem = 60;
+              openRecipeSlots.clear();
+              try { localStorage.removeItem(STORAGE_KEY); } catch (err) {}
+              state = cloneDefaults();
+              setResetButtonIdle();
+              setResetWeekButtonIdle();
+              closeModal('sound-modal');
+              renderAll();
+              playSFX('shuffle');
+              showToast('🗑️ All IronStride data reset.');
+            }
+            break;
+          }
+
+          case 'select-day': {
+            const dayId = btn.getAttribute('data-day');
+            if (VALID_DAYS.has(dayId)) {
+              state.selectedDay = dayId;
+              saveState();
+              playSFX('shuffle');
+              renderWeekTab();
+            }
+            break;
+          }
+
+          case 'reset-day': {
+            const day = DAYS_DATA.find(d => d.id === state.selectedDay);
+            if (day) {
+              day.habits.forEach(h => { delete state.checkedHabits[h.id]; });
+              saveState();
+              playSFX('shuffle');
+              renderWeekTab();
+            }
+            break;
+          }
+
+          case 'toggle-habit': {
+            const hid = btn.getAttribute('data-habit-id');
+            const nowChecked = !state.checkedHabits[hid];
+            state.checkedHabits[hid] = nowChecked;
+            saveState();
+            playSFX(nowChecked ? 'check' : 'shuffle');
+            renderWeekTab();
+
+            const day = DAYS_DATA.find(d => d.id === state.selectedDay);
+            if (nowChecked && day && day.habits.every(h => state.checkedHabits[h.id])) {
+              playSFX('celebration');
+              launchConfetti();
+              const msg = document.getElementById('celebration-msg');
+              if (msg) msg.textContent = `${day.heading} is 100% locked in!`;
+              openModal('celebration-modal');
+            }
+            break;
+          }
+
+          case 'set-timer':
+            stopTimer();
+            clearTimerDoneFlash();
+            timerTotal = Number(btn.getAttribute('data-sec')) || 60;
+            timerRem = timerTotal;
+            updateTimerUI();
+            playSFX('shuffle');
+            break;
+
+          case 'toggle-timer':
+            toggleTimer();
+            break;
+
+          case 'reset-timer':
+            stopTimer();
+            clearTimerDoneFlash();
+            timerRem = timerTotal;
+            updateTimerUI();
+            playSFX('shuffle');
+            break;
+
+          case 'set-shoulder': {
+            const val = btn.getAttribute('data-val');
+            state.shoulderMode = VALID_SHOULDER.has(val) ? val : 'good';
+            saveState();
+            playSFX('check');
+            renderCircuitTab();
+            break;
+          }
+
+          case 'toggle-deload':
+            state.deloadMode = !state.deloadMode;
+            saveState();
+            playSFX('check');
+            renderCircuitTab();
+            break;
+
+          case 'set-focus': {
+            const f = btn.getAttribute('data-focus');
+            if (VALID_FOCUS.has(f)) {
+              state.workoutFocus = f;
+              saveState();
+              playSFX('shuffle');
+              renderCircuitTab();
+            }
+            break;
+          }
+
+          case 'toggle-set': {
+            const key = btn.getAttribute('data-set-key');
+            state.completedSets[key] = !state.completedSets[key];
+            saveState();
+            playSFX(state.completedSets[key] ? 'check' : 'shuffle');
+            renderCircuitTab();
+            break;
+          }
+
+          case 'toggle-tracy':
+            state.tracySwap = !state.tracySwap;
+            saveState();
+            playSFX('check');
+            renderMealsTab();
+            break;
+
+          case 'lock-meal': {
+            const slotId = btn.getAttribute('data-slot');
+            state.lockedMeals[slotId] = !state.lockedMeals[slotId];
+            saveState();
+            playSFX('check');
+            renderMealsTab();
+            break;
+          }
+
+          case 'next-meal': {
+            const slotId = btn.getAttribute('data-slot');
+            const slot = MEAL_SLOTS.find(s => s.slotId === slotId);
+            if (slot) {
+              state.mealIndices[slotId] = ((state.mealIndices[slotId] || 0) + 1) % slot.options.length;
+              saveState();
+              playSFX('shuffle');
+              renderMealsTab();
+            }
+            break;
+          }
+
+          case 'randomize-meals':
+            MEAL_SLOTS.forEach(slot => {
+              if (!state.lockedMeals[slot.slotId]) {
+                const len = slot.options.length;
+                if (len > 1) {
+                  const curr = (state.mealIndices[slot.slotId] || 0) % len;
+                  const step = 1 + Math.floor(Math.random() * (len - 1));
+                  state.mealIndices[slot.slotId] = (curr + step) % len;
+                } else {
+                  state.mealIndices[slot.slotId] = 0;
+                }
+              }
+            });
+            saveState();
+            playSFX('shuffle');
+            renderMealsTab();
+            break;
+
+          case 'toggle-recipe': {
+            const slotId = btn.getAttribute('data-slot');
+            const drawer = document.getElementById(`recipe-${slotId}`);
+            if (drawer) {
+              const nowOpen = drawer.classList.toggle('open');
+              if (nowOpen) openRecipeSlots.add(slotId);
+              else openRecipeSlots.delete(slotId);
+              btn.setAttribute('aria-expanded', String(nowOpen));
+            }
+            playSFX('shuffle');
+            break;
+          }
+
+          case 'open-grocery':
+            renderGroceryList();
+            openModal('grocery-modal');
+            playSFX('shuffle');
+            break;
+
+          case 'toggle-grocery': {
+            const item = btn.getAttribute('data-item');
+            state.checkedGroceries[item] = !state.checkedGroceries[item];
+            saveState();
+            playSFX('check');
+            renderGroceryList();
+            break;
+          }
+
+          case 'copy-grocery': {
+            const cats = getCategorizedGroceries();
+            const lines = ['IronStride Grocery List:'];
+            Object.keys(cats).forEach(cat => {
+              if (cats[cat].length) {
+                lines.push(`\n${cat}:`);
+                cats[cat].forEach(i => lines.push(`- ${i}`));
+              }
+            });
+            const text = lines.join('\n');
+
+            const markCopyResult = (ok) => {
+              if (copyResetTimer) clearTimeout(copyResetTimer);
+              if (ok) {
+                playSFX('check');
+                btn.textContent = '✓ Copied!';
+                showToast('📋 Grocery list copied to clipboard.');
+              } else {
+                btn.textContent = '⚠️ Copy failed';
+                showToast('⚠️ Clipboard blocked — select list manually.', 'warn');
+              }
+              copyResetTimer = setTimeout(() => {
+                btn.textContent = '📋 Copy List';
+                copyResetTimer = null;
+              }, 1600);
+            };
+
+            const fallbackCopy = () => {
+              let ok = false;
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.top = '-9999px';
+              ta.style.left = '-9999px';
+              ta.style.fontSize = '16px';
+              document.body.appendChild(ta);
+              try {
+                ta.select();
+                ta.setSelectionRange(0, text.length);
+                ok = document.execCommand('copy') === true;
+              } catch (err) {
+                ok = false;
+              } finally {
+                document.body.removeChild(ta);
+              }
+              markCopyResult(ok);
+            };
+
+            if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+              navigator.clipboard.writeText(text).then(() => markCopyResult(true)).catch(fallbackCopy);
+            } else {
+              fallbackCopy();
+            }
+            break;
+          }
+
+          case 'toggle-milestone': {
+            const mid = btn.getAttribute('data-milestone-id');
+            state.checkedMilestones[mid] = !state.checkedMilestones[mid];
+            saveState();
+            playSFX(state.checkedMilestones[mid] ? 'check' : 'shuffle');
+            renderRoadmapTab();
+            break;
+          }
+        }
+      });
+
+      document.addEventListener('input', function (e) {
+        if (e.target.id === 'volume-slider') {
+          const val = Number(e.target.value);
+          state.volume = Number.isFinite(val) ? Math.min(100, Math.max(10, Math.round(val))) : 80;
+          const lbl = document.getElementById('volume-pct-label');
+          if (lbl) lbl.textContent = `${state.volume}%`;
+          saveState();
+        }
+        if (e.target.hasAttribute('data-waist-key')) {
+          const k = e.target.getAttribute('data-waist-key');
+          state.waist[k] = e.target.value;
+          saveState();
+          updateWaistDisplays();
+        }
+        if (e.target.hasAttribute('data-ex-log-id')) {
+          const id = e.target.getAttribute('data-ex-log-id');
+          const field = e.target.getAttribute('data-log-field');
+          if (field === 'wt' || field === 'reps') {
+            if (!state.exerciseLogs[id]) state.exerciseLogs[id] = { wt: '', reps: '' };
+            state.exerciseLogs[id][field] = e.target.value;
+            saveState();
+          }
+        }
+      });
+
+      document.addEventListener('change', function (e) {
+        if (e.target.id === 'import-json-input') {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result || ''));
+              if (!isPlainObject(parsed)) throw new Error('Invalid JSON root');
+              state = sanitizeState(parsed);
+              saveState();
+              renderAll();
+              playSFX('check');
+              showToast('📥 Backup imported successfully.');
+            } catch (err) {
+              showToast('⚠️ Invalid IronStride backup JSON.', 'error');
+            }
+          };
+          reader.onerror = () => {
+            showToast('⚠️ Failed to read backup file.', 'error');
+          };
+          reader.readAsText(file);
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeAllModals();
+        }
+      });
+
+      function renderAll() {
+        applyTheme(state.theme);
+        renderWeekTab();
+        renderCircuitTab();
+        renderMealsTab();
+        renderRoadmapTab();
+        renderSoundStudio();
+        updateTimerUI();
+      }
+
+      window.addEventListener('DOMContentLoaded', renderAll);
+    })();
+  </script>
+</body>
+</html>
