@@ -222,6 +222,28 @@
       flex-wrap: wrap;
     }
 
+    @media (max-width: 480px) {
+      .header-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 5px;
+      }
+      .header-actions .icon-pill-btn {
+        justify-content: center;
+        padding: 6px 4px;
+        font-size: 0.71rem;
+        gap: 3px;
+        white-space: nowrap;
+      }
+    }
+
+    @media (max-width: 345px) {
+      .header-actions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     .icon-pill-btn {
       background: var(--bg-surface-2);
       border: 1px solid var(--border-color);
@@ -802,6 +824,24 @@
       border-color: var(--success);
     }
 
+    .log-scope-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .log-scope-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.01em;
+    }
+
+    .log-scope-tag.swap {
+      color: var(--warning);
+    }
+
     /* ==========================================================================
        7. TAB 3: MEALS & GROCERY
        ========================================================================== */
@@ -885,6 +925,175 @@
       font-size: 1.15rem;
       font-weight: 900;
       margin-top: 2px;
+    }
+
+    .waist-stat-sub {
+      font-size: 0.66rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .waist-quick-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .waist-quick-field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .waist-log-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .waist-log-form input[type="date"] {
+      flex: 1 1 142px;
+      min-width: 0;
+    }
+
+    .waist-log-form input[type="number"] {
+      flex: 1 1 84px;
+      min-width: 0;
+    }
+
+    .waist-chart-wrap {
+      margin-top: 12px;
+      padding: 10px 10px 6px 10px;
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+    }
+
+    .waist-chart-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+    }
+
+    .waist-history-list {
+      margin-top: 10px;
+      max-height: 280px;
+      overflow-y: auto;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .waist-history-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 2px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.82rem;
+    }
+
+    .waist-history-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .waist-tag-pill {
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .waist-history-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .waist-delta-chip {
+      font-size: 0.72rem;
+      font-weight: 700;
+      min-width: 48px;
+      text-align: right;
+      color: var(--text-muted);
+    }
+
+    .waist-delta-chip.good {
+      color: var(--success);
+    }
+
+    .waist-delta-chip.up {
+      color: var(--accent);
+    }
+
+    .waist-del-btn {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      border-radius: 8px;
+      min-width: 30px;
+      height: 30px;
+      padding: 0 7px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .waist-del-btn.armed {
+      color: var(--danger);
+      border-color: var(--danger);
+      background: color-mix(in srgb, var(--danger) 12%, transparent);
+    }
+
+    .waist-empty {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 12px 8px 4px 8px;
+      margin: 0;
+    }
+
+    .data-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .data-summary-stat {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 9px 10px;
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+    }
+
+    .data-summary-stat strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      margin-top: 1px;
     }
 
     .theme-grid {
@@ -1062,8 +1271,9 @@
         </div>
         <div class="header-actions">
           <button class="icon-pill-btn" data-action="toggle-mute" id="btn-mute-toggle" aria-label="Toggle Sound" aria-pressed="true">🔊 On</button>
-          <button class="icon-pill-btn" data-action="open-modal" data-modal="sound-modal" aria-haspopup="dialog">🎛️ Sound Studio</button>
-          <button class="icon-pill-btn" data-action="open-modal" data-modal="theme-modal" aria-haspopup="dialog">🎨 Theme</button>
+          <button class="icon-pill-btn" data-action="open-modal" data-modal="sound-modal" aria-haspopup="dialog" aria-label="Open Sound Studio">🎛️ Sound</button>
+          <button class="icon-pill-btn" data-action="open-modal" data-modal="theme-modal" aria-haspopup="dialog" aria-label="Choose Theme">🎨 Theme</button>
+          <button class="icon-pill-btn" data-action="open-modal" data-modal="data-modal" aria-haspopup="dialog" aria-label="Open Data and Backup">💾 Data</button>
         </div>
       </div>
 
@@ -1131,15 +1341,21 @@
           <p style="font-size:0.77rem; color:var(--text-secondary); margin:0 0 10px 0;">
             Measure relaxed at the belly button (pre-food, post-bathroom). Skip the scale.
           </p>
-          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
-            <label style="font-size:0.8rem; font-weight:700; display:flex; align-items:center; gap:6px;">
-              Mon Baseline:
-              <input type="number" min="0" step="0.1" inputmode="decimal" class="mini-input" id="waist-mon-input" data-waist-key="mon" placeholder="e.g. 38.0" />
-            </label>
-            <label style="font-size:0.8rem; font-weight:700; display:flex; align-items:center; gap:6px;">
-              Sun Check-In:
-              <input type="number" min="0" step="0.1" inputmode="decimal" class="mini-input" id="waist-sun-input" data-waist-key="sun" placeholder="e.g. 37.6" />
-            </label>
+          <div class="waist-quick-row">
+            <div class="waist-quick-field">
+              <label for="waist-mon-input">Mon:</label>
+              <input type="number" min="1" max="150" step="0.1" inputmode="decimal" class="mini-input" id="waist-mon-input" data-waist-key="mon" placeholder="38.0" style="width:94px;" />
+              <button class="btn-secondary" data-action="log-waist-quick" data-waist-key="mon" aria-label="Save Monday waist measurement to history">Log</button>
+            </div>
+            <div class="waist-quick-field">
+              <label for="waist-sun-input">Sun:</label>
+              <input type="number" min="1" max="150" step="0.1" inputmode="decimal" class="mini-input" id="waist-sun-input" data-waist-key="sun" placeholder="37.6" style="width:94px;" />
+              <button class="btn-secondary" data-action="log-waist-quick" data-waist-key="sun" aria-label="Save Sunday waist measurement to history">Log</button>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:10px; padding-top:9px; border-top:1px solid var(--border-color);">
+            <span style="font-size:0.74rem; color:var(--text-muted);" id="waist-history-count-hint">Tap Log (or press Enter) to save today’s dated entry.</span>
+            <button class="btn-secondary" data-action="switch-tab" data-tab="tab-roadmap">📈 History &amp; Trend →</button>
           </div>
         </div>
 
@@ -1247,26 +1463,38 @@
            TAB 4: 6-MONTH LONG-TERM ROADMAP & WAIST LOG
            ====================================================================== -->
       <section id="tab-roadmap" class="tab-panel" role="tabpanel" aria-labelledby="nav-tab-roadmap">
-        <!-- Visual Waist Progress Summary Card -->
+        <!-- Visual Waist Progress Summary & History Card -->
         <div class="card">
           <div class="card-header">
-            <h2 class="card-title">📏 Waist Progress Summary</h2>
+            <h2 class="card-title">📏 Waist Progress &amp; History</h2>
             <span class="status-badge" id="roadmap-waist-badge">Log on Mon/Sun</span>
           </div>
           <div class="waist-summary-grid">
             <div class="waist-stat">
-              <div class="waist-stat-label">Mon Baseline</div>
+              <div class="waist-stat-label" id="summary-waist-mon-label">Baseline</div>
               <div class="waist-stat-val" id="summary-waist-mon">—</div>
+              <div class="waist-stat-sub" id="summary-waist-mon-date"></div>
             </div>
             <div class="waist-stat">
-              <div class="waist-stat-label">Latest Check-In</div>
+              <div class="waist-stat-label" id="summary-waist-sun-label">Latest Check-In</div>
               <div class="waist-stat-val" id="summary-waist-sun">—</div>
+              <div class="waist-stat-sub" id="summary-waist-sun-date"></div>
             </div>
             <div class="waist-stat">
               <div class="waist-stat-label">Change</div>
               <div class="waist-stat-val" id="summary-waist-diff">—</div>
+              <div class="waist-stat-sub" id="summary-waist-count"></div>
             </div>
           </div>
+
+          <div class="waist-log-form" role="group" aria-label="Log dated waist measurement">
+            <input type="date" class="mini-input" id="waist-history-date" aria-label="Measurement date" style="width:152px;" />
+            <input type="number" min="1" max="150" step="0.1" inputmode="decimal" class="mini-input" id="waist-history-val" placeholder="Inches" aria-label="Waist measurement in inches" style="width:98px;" />
+            <button class="btn-primary" data-action="add-waist-entry">＋ Log Entry</button>
+          </div>
+
+          <div id="waist-trend-chart"></div>
+          <div id="waist-history-list"></div>
         </div>
 
         <div class="card">
@@ -1369,21 +1597,44 @@
       <p style="font-size:0.73rem; color:var(--text-muted); margin:10px 0 0 0;">
         📱 <strong>iPhone Tip:</strong> Ensure your side Silent/Ring switch is not muted to hear Web Audio in Safari.
       </p>
+    </div>
+  </div>
 
-      <hr class="modal-divider" />
-      <div style="font-size:0.78rem; font-weight:800; color:var(--text-secondary); margin-bottom:8px;">Data &amp; Backup (Local Device)</div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px;">
-        <button class="btn-secondary" data-action="export-json" style="justify-content:center;">📤 Export JSON</button>
+  <!-- ========================================================================
+       MODAL 2B: DATA & BACKUP
+       ======================================================================== -->
+  <div class="modal-backdrop" id="data-modal" role="dialog" aria-modal="true" aria-labelledby="data-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3 id="data-modal-title" style="margin:0; font-size:1rem;">💾 Data &amp; Backup</h3>
+        <button class="close-btn" data-action="close-modal" data-modal="data-modal" aria-label="Close Data and Backup">✕</button>
+      </div>
+
+      <p style="font-size:0.77rem; color:var(--text-secondary); margin:0 0 12px 0;">
+        All IronStride progress is stored locally on this device. Export a JSON backup before clearing browser storage or switching phones.
+      </p>
+
+      <div class="data-summary-grid" id="data-modal-summary">
+        <div class="data-summary-stat">Waist Entries<strong id="data-stat-waist">0</strong></div>
+        <div class="data-summary-stat">Exercise Logs<strong id="data-stat-logs">0</strong></div>
+        <div class="data-summary-stat">Habits Checked<strong id="data-stat-habits">0</strong></div>
+        <div class="data-summary-stat">Milestones Done<strong id="data-stat-milestones">0</strong></div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+        <button class="btn-primary" data-action="export-json" style="justify-content:center;">📤 Export JSON</button>
         <button class="btn-secondary" data-action="import-json" style="justify-content:center;">📥 Import JSON</button>
       </div>
       <input type="file" id="import-json-input" accept="application/json,.json" style="display:none;" />
+
+      <hr class="modal-divider" />
       <button class="btn-secondary" data-action="reset-week" id="reset-week-btn" style="width:100%; justify-content:center;">
-        ↺ Reset Week (Keep Waist, Meals &amp; Roadmap)
+        ↺ Reset Week Checks (Keep Logs, Waist &amp; Roadmap)
       </button>
 
       <div class="danger-zone">
         <div style="font-size:0.72rem; font-weight:700; color:var(--danger); margin-bottom:6px;">
-          ⚠️ Danger Zone — clears all saved progress, logs, waist entries, and settings.
+          ⚠️ Danger Zone — clears all saved progress, logs, waist history, and settings.
         </div>
         <button class="btn-secondary" data-action="reset-app-data" id="reset-app-data-btn" style="width:100%; justify-content:center; color:var(--danger); border-color:var(--danger);">
           🗑️ Reset App Data
@@ -1556,6 +1807,8 @@
               url: 'https://www.youtube.com/watch?v=n_YW24F5HGc&t=44s',
               timeLabel: '0:44',
               tightSwap: {
+                logId: 'ex-1a-floor',
+                logTag: 'Floor Press',
                 name: '1A. Dumbbell Floor Press (Shoulder-Safe Swap)',
                 setsReps: '3 sets × 10–15 reps',
                 safety: '🛡️ Flat on floor • Elbows stop safely at floor • 45° arrow tuck',
@@ -1931,6 +2184,7 @@
         tracySwap: false,
         checkedHabits: {},
         waist: { mon: '', sun: '' },
+        waistHistory: [],
         completedSets: {},
         exerciseLogs: {},
         mealIndices: { breakfast: 0, lunch: 0, dinner: 0, hydration: 0 },
@@ -1944,6 +2198,53 @@
       const VALID_FOCUS = new Set(['mon', 'wed', 'sat']);
       const VALID_SHOULDER = new Set(['good', 'tight', 'protect']);
       const VALID_PACKS = new Set(Object.keys(PACK_PRESETS));
+      const VALID_WAIST_TAGS = new Set(['mon', 'sun', 'checkin']);
+      const UNSAFE_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
+      const FOCUS_SHORT_LABELS = { mon: 'Mon', wed: 'Wed', sat: 'Sat' };
+      const LEGACY_EXERCISE_IDS = new Set();
+      WORKOUT_SUPERSETS.forEach(group => {
+        group.exercises.forEach(ex => {
+          LEGACY_EXERCISE_IDS.add(ex.id);
+        });
+      });
+
+      function isSafeKey(k) {
+        return typeof k === 'string' && k.length > 0 && !UNSAFE_KEYS.has(k);
+      }
+
+      function getExerciseLogKey(focus, ex) {
+        const f = VALID_FOCUS.has(focus) ? focus : 'mon';
+        const variantId = (ex && (ex.logId || ex.id)) || '';
+        return `${f}_${variantId}`;
+      }
+
+      function getTodayLocalISO() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+      }
+
+      function isValidISODate(str) {
+        if (typeof str !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(str)) return false;
+        const [y, m, d] = str.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        return dt.getFullYear() === y && dt.getMonth() === m - 1 && dt.getDate() === d;
+      }
+
+      function formatWaistDate(isoDate) {
+        if (!isValidISODate(isoDate)) return String(isoDate || '');
+        const [y, m, d] = isoDate.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        return dt.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+      }
+
+      function formatWaistShortDate(isoDate) {
+        if (!isValidISODate(isoDate)) return String(isoDate || '');
+        const [, m, d] = isoDate.split('-').map(Number);
+        return `${m}/${d}`;
+      }
 
       function escHtml(val) {
         return String(val ?? '')
@@ -1966,23 +2267,42 @@
         const out = {};
         if (!isPlainObject(obj)) return out;
         Object.keys(obj).forEach(k => {
-          if (obj[k]) out[k] = true;
+          if (isSafeKey(k) && obj[k]) out[k] = true;
         });
         return out;
       }
 
-      function sanitizeExerciseLogs(obj) {
+      function sanitizeExerciseLogs(obj, fallbackFocus) {
         const out = {};
         if (!isPlainObject(obj)) return out;
+        const f = VALID_FOCUS.has(fallbackFocus) ? fallbackFocus : 'mon';
+        const legacyEntries = [];
+
         Object.keys(obj).forEach(k => {
+          if (!isSafeKey(k)) return;
           const entry = obj[k];
-          if (isPlainObject(entry)) {
-            out[k] = {
-              wt: entry.wt != null ? String(entry.wt) : '',
-              reps: entry.reps != null ? String(entry.reps) : ''
-            };
+          if (!isPlainObject(entry)) return;
+          const normalized = {
+            wt: entry.wt != null ? String(entry.wt) : '',
+            reps: entry.reps != null ? String(entry.reps) : ''
+          };
+          if (LEGACY_EXERCISE_IDS.has(k)) {
+            if (normalized.wt.trim() || normalized.reps.trim()) {
+              legacyEntries.push([`${f}_${k}`, normalized]);
+            }
+          } else {
+            out[k] = normalized;
           }
         });
+
+        // Migrate legacy unscoped keys (e.g. 'ex-1a') into the active focus key
+        // only when a scoped entry does not already exist.
+        legacyEntries.forEach(([scopedKey, normalized]) => {
+          if (!out[scopedKey]) {
+            out[scopedKey] = normalized;
+          }
+        });
+
         return out;
       }
 
@@ -1991,8 +2311,22 @@
         const str = String(val).trim();
         if (!str) return '';
         const num = Number(str);
-        if (!Number.isFinite(num) || num < 0) return '';
-        return str;
+        if (!Number.isFinite(num) || num <= 0 || num > 150) return '';
+        return String(Number(num.toFixed(1)));
+      }
+
+      function sanitizeWaistHistory(arr) {
+        if (!Array.isArray(arr)) return [];
+        const byDate = new Map();
+        arr.forEach(item => {
+          if (!isPlainObject(item)) return;
+          const date = typeof item.date === 'string' ? item.date.trim() : '';
+          const value = sanitizeWaistVal(item.value);
+          if (!isValidISODate(date) || !value) return;
+          const tag = VALID_WAIST_TAGS.has(item.tag) ? item.tag : 'checkin';
+          byDate.set(date, { date, value, tag });
+        });
+        return Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
       }
 
       function sanitizeState(parsed) {
@@ -2016,6 +2350,7 @@
             sun: sanitizeWaistVal(parsed.waist.sun)
           };
         }
+        base.waistHistory = sanitizeWaistHistory(parsed.waistHistory);
 
         const rawMeals = isPlainObject(parsed.mealIndices) ? parsed.mealIndices : {};
         MEAL_SLOTS.forEach(slot => {
@@ -2029,7 +2364,7 @@
 
         base.checkedHabits = sanitizeBoolMap(parsed.checkedHabits);
         base.completedSets = sanitizeBoolMap(parsed.completedSets);
-        base.exerciseLogs = sanitizeExerciseLogs(parsed.exerciseLogs);
+        base.exerciseLogs = sanitizeExerciseLogs(parsed.exerciseLogs, base.workoutFocus);
         base.lockedMeals = sanitizeBoolMap(parsed.lockedMeals);
         base.checkedGroceries = sanitizeBoolMap(parsed.checkedGroceries);
         base.checkedMilestones = sanitizeBoolMap(parsed.checkedMilestones);
@@ -2532,6 +2867,31 @@
         });
       }
 
+      function upsertWaistEntry(date, rawVal, tag) {
+        const cleanDate = isValidISODate(date) ? date : getTodayLocalISO();
+        const cleanVal = sanitizeWaistVal(rawVal);
+        if (!cleanVal) return { ok: false };
+        const cleanTag = VALID_WAIST_TAGS.has(tag) ? tag : 'checkin';
+        const idx = state.waistHistory.findIndex(e => e.date === cleanDate);
+        let updated = false;
+        if (idx >= 0) {
+          state.waistHistory[idx] = { date: cleanDate, value: cleanVal, tag: cleanTag };
+          updated = true;
+        } else {
+          state.waistHistory.push({ date: cleanDate, value: cleanVal, tag: cleanTag });
+        }
+        state.waistHistory.sort((a, b) => a.date.localeCompare(b.date));
+        saveState();
+        return { ok: true, updated, date: cleanDate, value: cleanVal };
+      }
+
+      function formatDelta(diff) {
+        const rounded = Math.abs(diff) < 0.05 ? 0 : Number(diff.toFixed(1));
+        if (rounded === 0) return { label: '0.0"', isGood: true, isZero: true };
+        if (rounded < 0) return { label: `${rounded.toFixed(1)}"`, isGood: true, isZero: false };
+        return { label: `+${rounded.toFixed(1)}"`, isGood: false, isZero: false };
+      }
+
       function updateWaistDisplays() {
         const monVal = state.waist.mon || '';
         const sunVal = state.waist.sun || '';
@@ -2544,36 +2904,197 @@
         if (sunIn && document.activeElement !== sunIn) sunIn.value = sunVal;
 
         const deltaBadge = document.getElementById('waist-delta-badge');
+        if (!isNaN(m) && !isNaN(s) && m > 0 && s > 0) {
+          const d = formatDelta(s - m);
+          if (deltaBadge) {
+            deltaBadge.textContent = `${d.label} this wk`;
+            deltaBadge.className = d.isGood ? 'status-badge safe' : 'status-badge accent';
+          }
+        } else {
+          if (deltaBadge) {
+            deltaBadge.textContent = 'Log Mon & Sun';
+            deltaBadge.className = 'status-badge';
+          }
+        }
+
+        const hist = state.waistHistory;
+        const countHint = document.getElementById('waist-history-count-hint');
+        if (countHint) {
+          countHint.textContent = hist.length
+            ? `${hist.length} dated ${hist.length === 1 ? 'entry' : 'entries'} saved in history.`
+            : 'Tap Log (or press Enter) to save today’s dated entry.';
+        }
+
         const roadBadge = document.getElementById('roadmap-waist-badge');
         const sumMon = document.getElementById('summary-waist-mon');
         const sumSun = document.getElementById('summary-waist-sun');
         const sumDiff = document.getElementById('summary-waist-diff');
+        const sumMonLbl = document.getElementById('summary-waist-mon-label');
+        const sumSunLbl = document.getElementById('summary-waist-sun-label');
+        const sumMonDate = document.getElementById('summary-waist-mon-date');
+        const sumSunDate = document.getElementById('summary-waist-sun-date');
+        const sumCount = document.getElementById('summary-waist-count');
 
-        if (sumMon) sumMon.textContent = monVal ? `${monVal}"` : '—';
-        if (sumSun) sumSun.textContent = sunVal ? `${sunVal}"` : '—';
+        if (hist.length > 0) {
+          const first = hist[0];
+          const latest = hist[hist.length - 1];
+          if (sumMonLbl) sumMonLbl.textContent = 'Baseline';
+          if (sumSunLbl) sumSunLbl.textContent = 'Latest Check-In';
+          if (sumMon) sumMon.textContent = `${Number(first.value).toFixed(1)}"`;
+          if (sumSun) sumSun.textContent = `${Number(latest.value).toFixed(1)}"`;
+          if (sumMonDate) sumMonDate.textContent = formatWaistDate(first.date);
+          if (sumSunDate) sumSunDate.textContent = formatWaistDate(latest.date);
+          if (sumCount) sumCount.textContent = `${hist.length} ${hist.length === 1 ? 'entry' : 'entries'}`;
 
-        if (!isNaN(m) && !isNaN(s)) {
-          const rawDiff = s - m;
-          const rounded = Math.abs(rawDiff) < 0.05 ? 0 : Number(rawDiff.toFixed(1));
-          const isGood = rounded <= 0;
-          const label = rounded === 0 ? '0.0"' : (rounded < 0 ? `${rounded.toFixed(1)}"` : `+${rounded.toFixed(1)}"`);
-          if (deltaBadge) {
-            deltaBadge.textContent = `${label} change`;
-            deltaBadge.className = isGood ? 'status-badge safe' : 'status-badge accent';
-          }
-          if (roadBadge) {
-            roadBadge.textContent = `${label} change`;
-            roadBadge.className = isGood ? 'status-badge safe' : 'status-badge accent';
-          }
-          if (sumDiff) {
-            sumDiff.textContent = label;
-            sumDiff.style.color = isGood ? 'var(--success)' : 'var(--accent)';
+          if (hist.length >= 2) {
+            const d = formatDelta(Number(latest.value) - Number(first.value));
+            if (roadBadge) {
+              roadBadge.textContent = `${d.label} total`;
+              roadBadge.className = d.isGood ? 'status-badge safe' : 'status-badge accent';
+            }
+            if (sumDiff) {
+              sumDiff.textContent = d.label;
+              sumDiff.style.color = d.isGood ? 'var(--success)' : 'var(--accent)';
+            }
+          } else {
+            if (roadBadge) { roadBadge.textContent = '1 entry logged'; roadBadge.className = 'status-badge accent'; }
+            if (sumDiff) { sumDiff.textContent = '—'; sumDiff.style.color = 'var(--text-primary)'; }
           }
         } else {
-          if (deltaBadge) { deltaBadge.textContent = 'Log Mon & Sun'; deltaBadge.className = 'status-badge'; }
-          if (roadBadge) { roadBadge.textContent = 'Log on Mon/Sun'; roadBadge.className = 'status-badge'; }
-          if (sumDiff) { sumDiff.textContent = '—'; sumDiff.style.color = 'var(--text-primary)'; }
+          if (sumMonLbl) sumMonLbl.textContent = 'Mon Baseline';
+          if (sumSunLbl) sumSunLbl.textContent = 'Sun Check-In';
+          if (sumMon) sumMon.textContent = !isNaN(m) && m > 0 ? `${m.toFixed(1)}"` : '—';
+          if (sumSun) sumSun.textContent = !isNaN(s) && s > 0 ? `${s.toFixed(1)}"` : '—';
+          if (sumMonDate) sumMonDate.textContent = '';
+          if (sumSunDate) sumSunDate.textContent = '';
+          if (sumCount) sumCount.textContent = 'Not saved to history';
+
+          if (!isNaN(m) && !isNaN(s) && m > 0 && s > 0) {
+            const d = formatDelta(s - m);
+            if (roadBadge) {
+              roadBadge.textContent = `${d.label} change`;
+              roadBadge.className = d.isGood ? 'status-badge safe' : 'status-badge accent';
+            }
+            if (sumDiff) {
+              sumDiff.textContent = d.label;
+              sumDiff.style.color = d.isGood ? 'var(--success)' : 'var(--accent)';
+            }
+          } else {
+            if (roadBadge) { roadBadge.textContent = 'Log below'; roadBadge.className = 'status-badge'; }
+            if (sumDiff) { sumDiff.textContent = '—'; sumDiff.style.color = 'var(--text-primary)'; }
+          }
         }
+      }
+
+      function renderWaistHistory() {
+        const dateIn = document.getElementById('waist-history-date');
+        if (dateIn && !dateIn.value) dateIn.value = getTodayLocalISO();
+
+        const chartEl = document.getElementById('waist-trend-chart');
+        const listEl = document.getElementById('waist-history-list');
+        const hist = state.waistHistory;
+
+        if (chartEl) {
+          if (hist.length >= 2) {
+            const vals = hist.map(e => Number(e.value));
+            const minV = Math.min(...vals);
+            const maxV = Math.max(...vals);
+            const span = maxV - minV;
+            const pad = span < 0.2 ? 0.5 : span * 0.2;
+            const lo = minV - pad;
+            const hi = maxV + pad;
+
+            const W = 360;
+            const H = 116;
+            const pL = 44;
+            const pR = 14;
+            const pT = 16;
+            const pB = 26;
+            const innerW = W - pL - pR;
+            const innerH = H - pT - pB;
+
+            const coords = hist.map((e, i) => {
+              const x = pL + (i / (hist.length - 1)) * innerW;
+              const y = pT + (1 - (Number(e.value) - lo) / (hi - lo)) * innerH;
+              return { x, y, e };
+            });
+
+            const polyPts = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+            const areaPts = `${coords[0].x.toFixed(1)},${(pT + innerH).toFixed(1)} ${polyPts} ${coords[coords.length - 1].x.toFixed(1)},${(pT + innerH).toFixed(1)}`;
+            const trendingDown = vals[vals.length - 1] <= vals[0];
+            const lastDotColor = trendingDown ? 'var(--success)' : 'var(--accent)';
+
+            const dotsSvg = coords.map((c, i) => {
+              const isLast = i === coords.length - 1;
+              return `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="${isLast ? 4.5 : 3}" fill="${isLast ? lastDotColor : 'var(--accent)'}" stroke="var(--bg-surface-2)" stroke-width="1.5"><title>${escHtml(formatWaistDate(c.e.date))}: ${Number(c.e.value).toFixed(1)}"</title></circle>`;
+            }).join('');
+
+            chartEl.innerHTML = `
+              <div class="waist-chart-wrap">
+                <svg class="waist-chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Waist measurement trend from ${Number(hist[0].value).toFixed(1)} to ${Number(hist[hist.length - 1].value).toFixed(1)} inches over ${hist.length} entries">
+                  <line x1="${pL}" y1="${pT}" x2="${W - pR}" y2="${pT}" stroke="var(--border-color)" stroke-dasharray="3 3" />
+                  <line x1="${pL}" y1="${pT + innerH}" x2="${W - pR}" y2="${pT + innerH}" stroke="var(--border-color)" />
+                  <text x="${pL - 6}" y="${pT + 4}" text-anchor="end" font-size="11" fill="var(--text-muted)">${maxV.toFixed(1)}"</text>
+                  <text x="${pL - 6}" y="${pT + innerH}" text-anchor="end" font-size="11" fill="var(--text-muted)">${minV.toFixed(1)}"</text>
+                  <polygon points="${areaPts}" fill="var(--accent-soft)" opacity="0.6" />
+                  <polyline points="${polyPts}" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+                  ${dotsSvg}
+                  <text x="${pL}" y="${H - 7}" text-anchor="start" font-size="11" fill="var(--text-muted)">${escHtml(formatWaistShortDate(hist[0].date))}</text>
+                  <text x="${W - pR}" y="${H - 7}" text-anchor="end" font-size="11" fill="var(--text-muted)">${escHtml(formatWaistShortDate(hist[hist.length - 1].date))}</text>
+                </svg>
+              </div>`;
+          } else {
+            chartEl.innerHTML = '';
+          }
+        }
+
+        if (!listEl) return;
+        if (hist.length === 0) {
+          listEl.innerHTML = '<p class="waist-empty">No dated check-ins yet. Log your first morning waist measurement above to start tracking your trend.</p>';
+          return;
+        }
+
+        const tagNames = { mon: 'Mon', sun: 'Sun', checkin: 'Check-In' };
+        const rows = [];
+        for (let i = hist.length - 1; i >= 0; i--) {
+          const entry = hist[i];
+          const isArmed = armedWaistDeleteDate === entry.date;
+          let deltaHtml = '<span class="waist-delta-chip">Start</span>';
+          if (i > 0) {
+            const d = formatDelta(Number(entry.value) - Number(hist[i - 1].value));
+            deltaHtml = `<span class="waist-delta-chip ${d.isGood ? 'good' : 'up'}">${d.label}</span>`;
+          }
+          rows.push(`
+            <div class="waist-history-row">
+              <div class="waist-history-meta">
+                <strong>${escHtml(formatWaistDate(entry.date))}</strong>
+                <span class="waist-tag-pill">${escHtml(tagNames[entry.tag] || 'Check-In')}</span>
+              </div>
+              <div class="waist-history-right">
+                <span style="font-weight:800;">${Number(entry.value).toFixed(1)}"</span>
+                ${deltaHtml}
+                <button class="waist-del-btn ${isArmed ? 'armed' : ''}" data-action="delete-waist-entry" data-date="${escHtml(entry.date)}" aria-label="${isArmed ? `Confirm delete waist entry for ${escHtml(formatWaistDate(entry.date))}` : `Delete waist entry for ${escHtml(formatWaistDate(entry.date))}`}">${isArmed ? 'Del?' : '✕'}</button>
+              </div>
+            </div>`);
+        }
+        listEl.innerHTML = `<div class="waist-history-list">${rows.join('')}</div>`;
+      }
+
+      function renderDataModalSummary() {
+        const wEl = document.getElementById('data-stat-waist');
+        const lEl = document.getElementById('data-stat-logs');
+        const hEl = document.getElementById('data-stat-habits');
+        const mEl = document.getElementById('data-stat-milestones');
+
+        const nonEmptyLogs = Object.keys(state.exerciseLogs).filter(k => {
+          const e = state.exerciseLogs[k];
+          return e && ((e.wt && e.wt.trim()) || (e.reps && e.reps.trim()));
+        }).length;
+
+        if (wEl) wEl.textContent = String(state.waistHistory.length);
+        if (lEl) lEl.textContent = String(nonEmptyLogs);
+        if (hEl) hEl.textContent = String(Object.keys(state.checkedHabits).filter(k => state.checkedHabits[k]).length);
+        if (mEl) mEl.textContent = String(Object.keys(state.checkedMilestones).filter(k => state.checkedMilestones[k]).length);
       }
 
       function renderWeekTab() {
@@ -2700,17 +3221,23 @@
         if (!container) return;
 
         const useSwap = state.shoulderMode === 'tight' || state.shoulderMode === 'protect';
+        const focusShort = FOCUS_SHORT_LABELS[state.workoutFocus] || 'Mon';
         container.innerHTML = WORKOUT_SUPERSETS.map(group => {
           const cardsHtml = group.exercises.map(raw => {
-            const ex = (useSwap && raw.tightSwap) ? { ...raw, ...raw.tightSwap } : raw;
+            const isSwapped = !!(useSwap && raw.tightSwap);
+            const ex = isSwapped ? { ...raw, ...raw.tightSwap } : raw;
             const numSets = state.deloadMode ? Math.max(1, Math.round(raw.defaultSets * 0.7)) : raw.defaultSets;
             let setBtns = '';
             for (let s = 1; s <= numSets; s++) {
-              const key = `${state.workoutFocus}_${ex.id}_s${s}`;
+              // Keep set completion tied to raw.id so mid-workout shoulder swaps keep checkmarks
+              const key = `${state.workoutFocus}_${raw.id}_s${s}`;
               const done = !!state.completedSets[key];
               setBtns += `<button class="set-btn ${done ? 'done' : ''}" data-action="toggle-set" data-set-key="${escHtml(key)}" aria-pressed="${done}" aria-label="${escHtml(ex.name)} Set ${s}">${done ? '✓ ' : ''}Set ${s}</button>`;
             }
-            const log = state.exerciseLogs[ex.id] || { wt: '', reps: '' };
+            // Scope exercise logs by both workout focus (mon/wed/sat) and swapped variant id
+            const logKey = getExerciseLogKey(state.workoutFocus, ex);
+            const log = state.exerciseLogs[logKey] || { wt: '', reps: '' };
+            const scopeLabel = isSwapped ? `${focusShort} • ${ex.logTag || 'Swap'}` : `${focusShort} Log`;
             return `
               <div class="exercise-card">
                 <div class="ex-top">
@@ -2726,9 +3253,12 @@
                 <p style="font-size:0.78rem; color:var(--text-secondary); margin:0 0 10px 0;">${escHtml(ex.cues)}</p>
                 <div class="set-row">
                   <div style="display:flex; gap:6px; flex-wrap:wrap;">${setBtns}</div>
-                  <div style="display:flex; gap:6px;">
-                    <input type="text" inputmode="decimal" class="mini-input" data-ex-log-id="${escHtml(ex.id)}" data-log-field="wt" placeholder="Wt" aria-label="${escHtml(ex.name)} weight in pounds" value="${escHtml(log.wt || '')}" style="width:84px;" />
-                    <input type="text" inputmode="numeric" class="mini-input" data-ex-log-id="${escHtml(ex.id)}" data-log-field="reps" placeholder="Reps" aria-label="${escHtml(ex.name)} reps" value="${escHtml(log.reps || '')}" style="width:72px;" />
+                  <div class="log-scope-wrap">
+                    <div style="display:flex; gap:6px;">
+                      <input type="text" inputmode="decimal" class="mini-input" data-ex-log-key="${escHtml(logKey)}" data-log-field="wt" placeholder="Wt" aria-label="${escHtml(focusShort)} ${escHtml(ex.name)} weight in pounds" value="${escHtml(log.wt || '')}" style="width:84px;" />
+                      <input type="text" inputmode="numeric" class="mini-input" data-ex-log-key="${escHtml(logKey)}" data-log-field="reps" placeholder="Reps" aria-label="${escHtml(focusShort)} ${escHtml(ex.name)} reps" value="${escHtml(log.reps || '')}" style="width:72px;" />
+                    </div>
+                    <span class="log-scope-tag ${isSwapped ? 'swap' : ''}">${escHtml(scopeLabel)}</span>
                   </div>
                 </div>
               </div>`;
@@ -2817,6 +3347,7 @@
 
       function renderRoadmapTab() {
         updateWaistDisplays();
+        renderWaistHistory();
         const container = document.getElementById('roadmap-phases-container');
         if (!container) return;
         let total = 0;
@@ -2986,9 +3517,19 @@
       let resetDisarmTimer = null;
       let resetWeekArmed = false;
       let resetWeekDisarmTimer = null;
+      let armedWaistDeleteDate = null;
+      let waistDeleteDisarmTimer = null;
       let copyResetTimer = null;
       let lastFocusedEl = null;
       let modalBackdropMouseDownTarget = null;
+
+      function clearWaistDeleteArm() {
+        armedWaistDeleteDate = null;
+        if (waistDeleteDisarmTimer) {
+          clearTimeout(waistDeleteDisarmTimer);
+          waistDeleteDisarmTimer = null;
+        }
+      }
 
       function openModal(modalId) {
         const m = document.getElementById(modalId);
@@ -3006,6 +3547,10 @@
       function closeModal(modalId) {
         const m = document.getElementById(modalId);
         if (m) m.classList.remove('open');
+        if (modalId === 'data-modal') {
+          setResetButtonIdle();
+          setResetWeekButtonIdle();
+        }
         if (!document.querySelector('.modal-backdrop.open') && lastFocusedEl) {
           try { lastFocusedEl.focus(); } catch (e) {}
           lastFocusedEl = null;
@@ -3014,6 +3559,8 @@
 
       function closeAllModals() {
         document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
+        setResetButtonIdle();
+        setResetWeekButtonIdle();
         if (lastFocusedEl) {
           try { lastFocusedEl.focus(); } catch (e) {}
           lastFocusedEl = null;
@@ -3037,7 +3584,7 @@
           resetWeekDisarmTimer = null;
         }
         const btn = document.getElementById('reset-week-btn');
-        if (btn) btn.textContent = '↺ Reset Week (Keep Waist, Meals & Roadmap)';
+        if (btn) btn.textContent = '↺ Reset Week Checks (Keep Logs, Waist & Roadmap)';
       }
 
       document.addEventListener('mousedown', function (e) {
@@ -3080,6 +3627,7 @@
           case 'open-modal': {
             const modalId = btn.getAttribute('data-modal');
             if (modalId === 'sound-modal') renderSoundStudio();
+            if (modalId === 'data-modal') renderDataModalSummary();
             openModal(modalId);
             playSFX('shuffle');
             break;
@@ -3138,7 +3686,7 @@
               const blob = new Blob([payload], { type: 'application/json' });
               const url = URL.createObjectURL(blob);
               const a = document.createElement('a');
-              const stamp = new Date().toISOString().slice(0, 10);
+              const stamp = getTodayLocalISO();
               a.href = url;
               a.download = `ironstride-backup-${stamp}.json`;
               document.body.appendChild(a);
@@ -3198,7 +3746,8 @@
               state = cloneDefaults();
               setResetButtonIdle();
               setResetWeekButtonIdle();
-              closeModal('sound-modal');
+              clearWaistDeleteArm();
+              closeModal('data-modal');
               renderAll();
               playSFX('shuffle');
               showToast('🗑️ All IronStride data reset.');
@@ -3381,20 +3930,33 @@
           case 'copy-grocery': {
             const cats = getCategorizedGroceries();
             const lines = ['IronStride Grocery List:'];
+            let totalCount = 0;
+            let remainingCount = 0;
             Object.keys(cats).forEach(cat => {
-              if (cats[cat].length) {
+              const items = cats[cat] || [];
+              totalCount += items.length;
+              const needed = items.filter(i => !state.checkedGroceries[i]);
+              if (needed.length) {
+                remainingCount += needed.length;
                 lines.push(`\n${cat}:`);
-                cats[cat].forEach(i => lines.push(`- ${i}`));
+                needed.forEach(i => lines.push(`- ${i}`));
               }
             });
+            if (remainingCount === 0) {
+              showToast('✓ All grocery items are already checked off.');
+              break;
+            }
             const text = lines.join('\n');
+            const skippedCount = totalCount - remainingCount;
 
             const markCopyResult = (ok) => {
               if (copyResetTimer) clearTimeout(copyResetTimer);
               if (ok) {
                 playSFX('check');
                 btn.textContent = '✓ Copied!';
-                showToast('📋 Grocery list copied to clipboard.');
+                showToast(skippedCount > 0
+                  ? `📋 Copied ${remainingCount} unchecked ${remainingCount === 1 ? 'item' : 'items'} (${skippedCount} checked skipped).`
+                  : '📋 Grocery list copied to clipboard.');
               } else {
                 btn.textContent = '⚠️ Copy failed';
                 showToast('⚠️ Clipboard blocked — select list manually.', 'warn');
@@ -3435,6 +3997,85 @@
             break;
           }
 
+          case 'log-waist-quick': {
+            const key = btn.getAttribute('data-waist-key');
+            if (key !== 'mon' && key !== 'sun') break;
+            const inputEl = document.getElementById(`waist-${key}-input`);
+            const rawVal = inputEl ? inputEl.value : state.waist[key];
+            const cleanVal = sanitizeWaistVal(rawVal);
+            if (!cleanVal) {
+              showToast('⚠️ Enter a valid waist measurement first.', 'warn');
+              if (inputEl) inputEl.focus();
+              break;
+            }
+            state.waist[key] = cleanVal;
+            const res = upsertWaistEntry(getTodayLocalISO(), cleanVal, key);
+            if (res.ok) {
+              updateWaistDisplays();
+              renderWaistHistory();
+              playSFX('check');
+              showToast(res.updated
+                ? `📏 Updated ${formatWaistDate(res.date)} to ${Number(res.value).toFixed(1)}".`
+                : `📏 Logged ${Number(res.value).toFixed(1)}" for ${formatWaistDate(res.date)}.`);
+            }
+            break;
+          }
+
+          case 'add-waist-entry': {
+            const dateEl = document.getElementById('waist-history-date');
+            const valEl = document.getElementById('waist-history-val');
+            const dateVal = dateEl && dateEl.value ? dateEl.value : getTodayLocalISO();
+            if (!isValidISODate(dateVal)) {
+              showToast('⚠️ Please choose a valid date.', 'warn');
+              if (dateEl) dateEl.focus();
+              break;
+            }
+            const cleanVal = sanitizeWaistVal(valEl ? valEl.value : '');
+            if (!cleanVal) {
+              showToast('⚠️ Enter a waist measurement between 1 and 150".', 'warn');
+              if (valEl) valEl.focus();
+              break;
+            }
+            const [y, m, d] = dateVal.split('-').map(Number);
+            const dow = new Date(y, m - 1, d).getDay();
+            const tag = dow === 1 ? 'mon' : (dow === 0 ? 'sun' : 'checkin');
+            const res = upsertWaistEntry(dateVal, cleanVal, tag);
+            if (res.ok) {
+              if (valEl) valEl.value = '';
+              clearWaistDeleteArm();
+              updateWaistDisplays();
+              renderWaistHistory();
+              playSFX('check');
+              showToast(res.updated
+                ? `📏 Updated ${formatWaistDate(res.date)} to ${Number(res.value).toFixed(1)}".`
+                : `📏 Logged ${Number(res.value).toFixed(1)}" for ${formatWaistDate(res.date)}.`);
+            }
+            break;
+          }
+
+          case 'delete-waist-entry': {
+            const dateStr = btn.getAttribute('data-date');
+            if (!dateStr) break;
+            if (armedWaistDeleteDate !== dateStr) {
+              armedWaistDeleteDate = dateStr;
+              if (waistDeleteDisarmTimer) clearTimeout(waistDeleteDisarmTimer);
+              waistDeleteDisarmTimer = setTimeout(() => {
+                clearWaistDeleteArm();
+                renderWaistHistory();
+              }, 3500);
+              renderWaistHistory();
+            } else {
+              state.waistHistory = state.waistHistory.filter(e => e.date !== dateStr);
+              clearWaistDeleteArm();
+              saveState();
+              updateWaistDisplays();
+              renderWaistHistory();
+              playSFX('shuffle');
+              showToast(`🗑️ Removed ${formatWaistDate(dateStr)} waist entry.`);
+            }
+            break;
+          }
+
           case 'toggle-milestone': {
             const mid = btn.getAttribute('data-milestone-id');
             state.checkedMilestones[mid] = !state.checkedMilestones[mid];
@@ -3456,16 +4097,18 @@
         }
         if (e.target.hasAttribute('data-waist-key')) {
           const k = e.target.getAttribute('data-waist-key');
-          state.waist[k] = e.target.value;
-          saveState();
-          updateWaistDisplays();
+          if (k === 'mon' || k === 'sun') {
+            state.waist[k] = e.target.value;
+            saveState();
+            updateWaistDisplays();
+          }
         }
-        if (e.target.hasAttribute('data-ex-log-id')) {
-          const id = e.target.getAttribute('data-ex-log-id');
+        if (e.target.hasAttribute('data-ex-log-key')) {
+          const logKey = e.target.getAttribute('data-ex-log-key');
           const field = e.target.getAttribute('data-log-field');
-          if (field === 'wt' || field === 'reps') {
-            if (!state.exerciseLogs[id]) state.exerciseLogs[id] = { wt: '', reps: '' };
-            state.exerciseLogs[id][field] = e.target.value;
+          if (isSafeKey(logKey) && (field === 'wt' || field === 'reps')) {
+            if (!state.exerciseLogs[logKey]) state.exerciseLogs[logKey] = { wt: '', reps: '' };
+            state.exerciseLogs[logKey][field] = e.target.value;
             saveState();
           }
         }
@@ -3480,6 +4123,7 @@
             try {
               const parsed = JSON.parse(String(reader.result || ''));
               if (!isPlainObject(parsed)) throw new Error('Invalid JSON root');
+              clearWaistDeleteArm();
               state = sanitizeState(parsed);
               saveState();
               renderAll();
@@ -3499,6 +4143,17 @@
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
           closeAllModals();
+        } else if (e.key === 'Enter' && e.target) {
+          if (e.target.id === 'waist-history-val') {
+            e.preventDefault();
+            const addBtn = document.querySelector('[data-action="add-waist-entry"]');
+            if (addBtn) addBtn.click();
+          } else if (e.target.hasAttribute && e.target.hasAttribute('data-waist-key')) {
+            e.preventDefault();
+            const k = e.target.getAttribute('data-waist-key');
+            const logBtn = document.querySelector(`[data-action="log-waist-quick"][data-waist-key="${k}"]`);
+            if (logBtn) logBtn.click();
+          }
         }
       });
 
@@ -3509,6 +4164,7 @@
         renderMealsTab();
         renderRoadmapTab();
         renderSoundStudio();
+        renderDataModalSummary();
         updateTimerUI();
       }
 
