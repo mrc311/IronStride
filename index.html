@@ -2176,7 +2176,7 @@
         theme: 'midnight',
         soundEnabled: true,
         volume: 80,
-        soundPack: 'arcade',
+        soundPack: 'zen',
         selectedDay: 'mon',
         workoutFocus: 'mon',
         shoulderMode: 'good', // 'good' | 'tight' | 'protect'
@@ -2712,7 +2712,7 @@
 
       function playSFX(eventKey) {
         if (!state.soundEnabled) return;
-        const pack = PACK_PRESETS[state.soundPack] || PACK_PRESETS.arcade;
+        const pack = PACK_PRESETS[state.soundPack] || PACK_PRESETS.zen;
         const recipeKey = pack[eventKey] || 'chime';
         const notes = SOUND_RECIPES[recipeKey] || SOUND_RECIPES.chime;
         const vol = Math.max(0.01, ((state.volume || 80) / 100) * 0.22);
