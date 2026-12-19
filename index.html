@@ -6,7 +6,12 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="IronStride" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="Shoulder-safe 3x/week gym circuit, hand-portion meal planner, rest timer, and visceral fat plan." />
   <meta name="theme-color" content="#090e1a" id="meta-theme-color" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <title>IronStride — Shoulder-Safe 3x/Week Gym &amp; Visceral Fat Plan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -3509,6 +3514,13 @@
 
       window.addEventListener('DOMContentLoaded', renderAll);
     })();
+  </script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>
