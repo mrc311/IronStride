@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="IronStride" />
@@ -485,6 +486,58 @@
       max-height: 90dvh;
       overflow-y: auto;
       box-shadow: 0 24px 50px rgba(0, 0, 0, 0.65);
+    }
+
+    .modal-sheet.video-sheet {
+      max-width: 720px;
+      padding: 14px 16px 16px 16px;
+    }
+
+    .video-frame-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .video-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-fallback-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+      padding: 20px;
+      height: 100%;
+      background: var(--bg-surface-2);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+    }
+
+    .video-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .video-hint {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin: 8px 0 0 0;
     }
 
     .modal-header {
@@ -1673,6 +1726,29 @@
       <button class="btn-primary" data-action="close-modal" data-modal="celebration-modal" style="width:100%; justify-content:center;">
         Keep Striding 🚀
       </button>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 5: IN-APP EXERCISE FORM VIDEO PLAYER
+       ======================================================================== -->
+  <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="modal-sheet video-sheet">
+      <div class="modal-header">
+        <div style="min-width:0;">
+          <h3 id="video-modal-title" style="margin:0; font-size:0.98rem;">Exercise Form Demo</h3>
+          <span class="status-badge accent" id="video-modal-time" style="margin-top:4px;"></span>
+        </div>
+        <button class="close-btn" data-action="close-modal" data-modal="video-modal" aria-label="Close video player">✕</button>
+      </div>
+      <div class="video-frame-wrap" id="video-frame-wrap"></div>
+      <div class="video-footer">
+        <button class="btn-secondary" data-action="toggle-video-host" id="video-host-toggle-btn">⇄ Try Standard Player</button>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="btn-primary" id="video-external-link">Open on YouTube ↗</a>
+      </div>
+      <p class="video-hint" id="video-modal-hint">
+        If YouTube shows an error (e.g., Error 153 from a strict blocker or local file), tap <strong>Try Standard Player</strong> or <strong>Open on YouTube ↗</strong>.
+      </p>
     </div>
   </div>
 
@@ -3245,8 +3321,8 @@
                     <h3 class="ex-name">${escHtml(ex.name)}</h3>
                     <p class="ex-meta">${escHtml(ex.setsReps)}${state.deloadMode ? ` (Deload: ${numSets} sets)` : ''}</p>
                   </div>
-                  <a href="${escHtml(ex.url)}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="white-space:nowrap; font-size:0.75rem;">
-                    ▶ Watch Form (${escHtml(ex.timeLabel)}) ↗
+                  <a href="${escHtml(ex.url)}" target="_blank" rel="noopener noreferrer" class="btn-primary" data-action="open-video" data-video-title="${escHtml(ex.name)}" data-video-time="${escHtml(ex.timeLabel)}" style="white-space:nowrap; font-size:0.75rem;">
+                    ▶ Watch Form (${escHtml(ex.timeLabel)})
                   </a>
                 </div>
                 <div class="safety-tag">${escHtml(ex.safety)}</div>
@@ -3544,9 +3620,104 @@
         }
       }
 
+      let activeVideoState = null;
+      let useStandardYouTubeHost = false;
+
+      function parseYouTubeTimestamp(raw) {
+        if (!raw) return 0;
+        const s = String(raw).trim().toLowerCase();
+        if (/^\d+$/.test(s)) return Number(s);
+        let total = 0;
+        const h = s.match(/(\d+)h/);
+        const m = s.match(/(\d+)m/);
+        const sec = s.match(/(\d+)s/);
+        if (h) total += Number(h[1]) * 3600;
+        if (m) total += Number(m[1]) * 60;
+        if (sec) total += Number(sec[1]);
+        return total;
+      }
+
+      function parseYouTubeEmbed(rawUrl) {
+        try {
+          const u = new URL(rawUrl, location.href);
+          const host = u.hostname.replace(/^www\./, '').toLowerCase();
+          let videoId = '';
+          let startSec = 0;
+          if (host === 'youtu.be') {
+            videoId = u.pathname.replace(/^\//, '').split('/')[0];
+            startSec = parseYouTubeTimestamp(u.searchParams.get('t') || u.searchParams.get('start'));
+          } else if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+            if (u.pathname === '/watch') {
+              videoId = u.searchParams.get('v') || '';
+              startSec = parseYouTubeTimestamp(u.searchParams.get('t') || u.searchParams.get('start'));
+            } else if (u.pathname.startsWith('/embed/')) {
+              videoId = u.pathname.split('/')[2] || '';
+              startSec = parseYouTubeTimestamp(u.searchParams.get('start') || u.searchParams.get('t'));
+            }
+          }
+          if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) return null;
+          return { videoId, startSec: Math.max(0, Math.floor(startSec)) };
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function clearVideoFrame() {
+        const wrap = document.getElementById('video-frame-wrap');
+        if (wrap) wrap.innerHTML = '';
+        activeVideoState = null;
+      }
+
+      function renderActiveVideo() {
+        if (!activeVideoState) return;
+        const { url, title, timeLabel, embed } = activeVideoState;
+        const titleEl = document.getElementById('video-modal-title');
+        const timeEl = document.getElementById('video-modal-time');
+        const wrap = document.getElementById('video-frame-wrap');
+        const extLink = document.getElementById('video-external-link');
+        const toggleBtn = document.getElementById('video-host-toggle-btn');
+
+        if (titleEl) titleEl.textContent = title || 'Exercise Form Demo';
+        if (timeEl) {
+          timeEl.textContent = timeLabel ? `Starts at ${timeLabel}` : '';
+          timeEl.style.display = timeLabel ? 'inline-flex' : 'none';
+        }
+        if (extLink) extLink.setAttribute('href', url);
+        if (toggleBtn) {
+          toggleBtn.textContent = useStandardYouTubeHost ? '⇄ Try Privacy Player' : '⇄ Try Standard Player';
+        }
+
+        if (!wrap) return;
+        if (location.protocol === 'file:') {
+          if (toggleBtn) toggleBtn.style.display = 'none';
+          wrap.innerHTML = `
+            <div class="video-fallback-box">
+              <strong style="color:var(--text-primary);">Embedded video needs HTTPS or localhost</strong>
+              <span>YouTube blocks embedded players when opened directly from a <code>file://</code> path (no web referrer). Open IronStride via GitHub Pages or <code>http://localhost</code> to play inline.</span>
+              <a href="${escHtml(url)}" target="_blank" rel="noopener noreferrer" class="btn-primary">▶ Open on YouTube ↗</a>
+            </div>`;
+          return;
+        }
+
+        if (toggleBtn) toggleBtn.style.display = 'inline-flex';
+        const host = useStandardYouTubeHost ? 'https://www.youtube.com' : 'https://www.youtube-nocookie.com';
+        const params = new URLSearchParams({
+          rel: '0',
+          playsinline: '1',
+          autoplay: '1'
+        });
+        if (embed.startSec > 0) params.set('start', String(embed.startSec));
+        const embedSrc = `${host}/embed/${embed.videoId}?${params.toString()}`;
+
+        wrap.innerHTML = `<iframe src="${escHtml(embedSrc)}" title="${escHtml(title || 'Exercise Form Demo')}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      }
+
       function closeModal(modalId) {
         const m = document.getElementById(modalId);
         if (m) m.classList.remove('open');
+        if (modalId === 'video-modal') {
+          clearVideoFrame();
+        }
         if (modalId === 'data-modal') {
           setResetButtonIdle();
           setResetWeekButtonIdle();
@@ -3559,6 +3730,7 @@
 
       function closeAllModals() {
         document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
+        clearVideoFrame();
         setResetButtonIdle();
         setResetWeekButtonIdle();
         if (lastFocusedEl) {
@@ -3635,6 +3807,35 @@
 
           case 'close-modal':
             closeModal(btn.getAttribute('data-modal'));
+            break;
+
+          case 'open-video': {
+            const url = btn.getAttribute('href') || '';
+            const embed = parseYouTubeEmbed(url);
+            // Let search URLs and modifier clicks open normally in a new tab
+            if (!embed || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+              break;
+            }
+            e.preventDefault();
+            activeVideoState = {
+              url,
+              title: btn.getAttribute('data-video-title') || 'Exercise Form Demo',
+              timeLabel: btn.getAttribute('data-video-time') || '',
+              embed
+            };
+            useStandardYouTubeHost = false;
+            renderActiveVideo();
+            openModal('video-modal');
+            playSFX('shuffle');
+            break;
+          }
+
+          case 'toggle-video-host':
+            if (activeVideoState) {
+              useStandardYouTubeHost = !useStandardYouTubeHost;
+              renderActiveVideo();
+              playSFX('shuffle');
+            }
             break;
 
           case 'set-theme':
